@@ -1,9 +1,11 @@
 # Dev's Life
 
-One front door for every class and banking site. Plain HTML, CSS and JS with no build step. GitHub Pages serves it from the main branch root.
+One password-protected site for every class site, assignment and banking site.
 
-Live at https://hellomate2.github.io/devs-life/
+Live at https://hellomate2.github.io/devs-life/ (GitHub Pages, served from the docs folder).
 
-Exam countdowns come from the EXAMS list in `assets/sites.js`. Each one hides itself once its start time passes.
+This repo holds only the built output. Every HTML page in docs is encrypted with StatiCrypt, so the page text cannot be read without the password. PDFs, images, CSS and JS are not encrypted.
 
-To add a new site, add one object to the SITES array in `assets/sites.js` (section, group, title, url, blurb, links) and push.
+The sources live on Dev's laptop in ~/Downloads/devs-life (hub pages, assets, tools) and are never pushed. To rebuild: run `python3 tools/sync_bcourses.py` to refresh assignments, then `tools/build.sh --push`.
+
+To add a new site, add its repo name to REPOS in tools/build.sh, then add one object to the SITES array in assets/sites.js, and rebuild.
