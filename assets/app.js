@@ -37,7 +37,10 @@
       byGroup[s.group].push(s);
     });
     document.getElementById(sec + "-body").innerHTML = groups.map(function (g) {
-      return '<div class="group"><h3>' + esc(g) + '</h3><div class="grid">' +
+      var list = byGroup[g];
+      var pair = list.length === 2 && !list.some(function (s) { return s.tag; });
+      return '<div class="group">' + (g ? "<h3>" + esc(g) + "</h3>" : "") +
+        '<div class="grid' + (pair ? " pair" : "") + '">' +
         byGroup[g].map(card).join("") + "</div></div>";
     }).join("");
   });

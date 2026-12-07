@@ -1,5 +1,5 @@
 // All site data lives here. To add a site, add one object to SITES.
-// section: "classes" or "banking". group: the course or topic heading it sits under.
+// section: "classes" or "banking". group: the course heading it sits under ("" for no heading).
 // Order in this array is the order on the page.
 
 window.EXAMS = [
@@ -65,7 +65,7 @@ window.SITES = [
     ]
   },
   {
-    section: "banking", group: "Technicals",
+    section: "banking", group: "",
     title: "Banker",
     url: "https://hellomate2.github.io/banker/",
     blurb: "Investment banking technicals from zero to Superday. Nine modules, 55 lessons, 144 interview questions and six live sandboxes.",
@@ -80,7 +80,7 @@ window.SITES = [
     ]
   },
   {
-    section: "banking", group: "Recruiting",
+    section: "banking", group: "",
     title: "Spring Rush 2027",
     url: "https://hellomate2.github.io/spring-rush-2027/",
     blurb: "The plan for spring 2027 finance rush, laid out week by week. What to do today, drills, a case writer, and markets and deals to know.",
