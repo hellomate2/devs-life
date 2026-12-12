@@ -75,6 +75,76 @@
       '<span class="atitle">' + esc(a.title) + OUT + "</span>" + when + "</a></li>";
   }
 
+  /* ---------- Upcoming data (deadlines, travel, admin) ---------- */
+  var ZLABEL = { "America/Los_Angeles": "PT", "America/New_York": "ET" };
+  var fmtTime = new Intl.DateTimeFormat("en-US", { timeZone: TZ, hour: "numeric", minute: "2-digit" });
+  function fmtIn(tz, opts) { return new Intl.DateTimeFormat("en-US", Object.assign({ timeZone: tz }, opts)); }
+  var DEADLINE = { assignment: 1, project: 1, quiz: 1, form: 1 };
+  function upItems() {
+    var list = (window.UPCOMING || []).map(function (i) { return Object.assign({}, i); });
+    var byUrl = {};
+    ASSIGN.forEach(function (a) { if (a.url) byUrl[a.url] = a; });
+    var seen = {};
+    list.forEach(function (i) {
+      if (!i.url) return;
+      seen[i.url] = 1;
+      var a = byUrl[i.url];
+      // A fresh bCourses sync wins: drop work it shows as turned in
+      if (a && a.submitted && i.kind !== "exam") i.status = "submitted";
+    });
+    // Dated bCourses work that the brief did not cover
+    upcoming(ASSIGN).forEach(function (a) {
+      if (seen[a.url]) return;
+      list.push({ title: a.title, area: a.course, start: a.due, end: null, allDay: false, kind: "assignment",
+        status: "open", note: "", url: a.url, section: "due", src: "bcourses" });
+    });
+    list.forEach(function (i) {
+      i.s = i.start ? Date.parse(i.start) : null;
+      i.e = i.end ? Date.parse(i.end) : null;
+      i.hideAt = i.s === null ? Infinity : i.e !== null ? i.e : i.allDay ? endOfDayPT(i.s) : i.s;
+    });
+    return list.filter(function (i) { return i.hideAt > NOW && i.status !== "submitted"; })
+      .sort(function (a, b) { return (a.s === null ? Infinity : a.s) - (b.s === null ? Infinity : b.s); });
+  }
+  function timeLabel(i) {
+    if (i.flight) return fmtIn(i.flight.fromTz, { hour: "numeric", minute: "2-digit" }).format(new Date(i.s)) + " " + (ZLABEL[i.flight.fromTz] || "");
+    if (i.allDay) return i.e && dayIndex(i.e) !== dayIndex(i.s) ? "Through " + fmtDay.format(new Date(i.e)) : "All day";
+    var t = fmtTime.format(new Date(i.s));
+    if (i.e && dayIndex(i.e) === dayIndex(i.s)) return t + " to " + fmtTime.format(new Date(i.e));
+    return (DEADLINE[i.kind] ? "Due " : i.deadline ? "By " : "") + t;
+  }
+  function flightLines(i) {
+    var f = i.flight;
+    var at = function (t, tz) {
+      var d = fmtIn(tz, { weekday: "short", month: "short", day: "numeric" }).format(new Date(t)).replace(",", "");
+      return d + " at " + fmtIn(tz, { hour: "numeric", minute: "2-digit" }).format(new Date(t)) + " " + (ZLABEL[tz] || tz);
+    };
+    var dep = at(i.s, f.fromTz);
+    var arr = i.e ? at(i.e, f.toTz) : "";
+    return '<span class="fl"><span><b>Departs ' + esc(f.from) + "</b>" + (f.fromTerm ? " " + esc(f.fromTerm) : "") + ", " + esc(dep) + "</span>" +
+      (arr ? '<span><b>Arrives ' + esc(f.to) + "</b>" + (f.toTerm ? " " + esc(f.toTerm) : "") + ", " + esc(arr) + "</span>" : "") + "</span>";
+  }
+  function tags(i) {
+    var t = [];
+    if (i.warn) t.push('<span class="utag warn">Heads up</span>');
+    if (/optional/i.test(i.title)) t.push('<span class="utag">Optional</span>');
+    if (i.onCalendar === false) t.push('<span class="utag">Not on calendar</span>');
+    return t.join("");
+  }
+  function urow(i, mode) {
+    // mode "day": time in the left column. mode "list": date in the left column.
+    var left = mode === "day" ? esc(timeLabel(i))
+      : i.s === null ? "No date" : esc(fmtDay.format(new Date(i.s))) + (i.allDay ? "" : '<span class="ut">' + esc(timeLabel(i)) + "</span>");
+    var title = i.url ? '<a href="' + esc(i.url) + '" target="_blank" rel="noopener">' + esc(i.title) + OUT + "</a>" : esc(i.title);
+    var relTxt = i.s !== null && i.s > NOW ? rel(i.s) : i.s !== null ? "now" : "";
+    return '<li class="urow' + (i.warn ? " is-warn" : "") + '"><span class="uw">' + left + "</span>" +
+      '<span class="ub"><span class="uh"><span class="ua">' + esc(i.area) + "</span>" + tags(i) + "</span>" +
+      '<span class="utitle">' + title + "</span>" +
+      (i.flight ? flightLines(i) : "") +
+      (i.note ? '<span class="unote">' + esc(i.note) + "</span>" : "") + "</span>" +
+      (mode === "list" && relTxt ? '<span class="urel">' + esc(relTxt) + "</span>" : "") + "</li>";
+  }
+
   /* ---------- Home ---------- */
   if (PAGE === "home") {
     var now = new Date();
@@ -112,6 +182,18 @@
     $("next-due").innerHTML = next.length
       ? '<div class="next-head"><h3>Due next</h3><a href="assignments.html">All assignments</a></div><ul class="alist">' + next.map(function (a) { return row(a, true); }).join("") + "</ul>"
       : '<div class="next-head"><h3>Due next</h3><a href="assignments.html">All assignments</a></div><p class="empty">Nothing due on bCourses right now.</p>';
+
+    // Next 7 days from the upcoming list
+    var weekEl = $("week");
+    if (weekEl) {
+      var wk = upItems().filter(function (i) { return i.s !== null && i.s < NOW + 7 * 864e5; }).slice(0, 10);
+      weekEl.innerHTML = '<div class="next-head"><h3>Next 7 days</h3><a href="upcoming.html">Full schedule</a></div>' +
+        (wk.length ? '<ul class="wk">' + wk.map(function (i) {
+          var d = i.s < NOW ? "Now" : fmtDay.format(new Date(i.s));
+          return '<li class="wk-i' + (i.warn ? " is-warn" : "") + '"><span class="wk-d">' + esc(d) + '</span><span class="wk-t">' + esc(i.allDay ? "All day" : timeLabel(i)) + "</span>" +
+            '<span class="wk-x"><span class="ua">' + esc(i.area) + "</span> " + esc(i.title) + "</span></li>";
+        }).join("") + "</ul>" : '<p class="empty">Nothing in the next week.</p>');
+    }
 
     // Key dates
     var kd = (window.KEY_DATES || []).map(function (k) {
@@ -223,6 +305,54 @@
       $("assign-body").innerHTML = html;
     };
     render();
+  }
+
+  /* ---------- Upcoming page ---------- */
+  if (PAGE === "upcoming") {
+    if (window.UPCOMING_STAMP) {
+      var ud = new Date(window.UPCOMING_STAMP.replace(" ", "T"));
+      $("synced").textContent = "Built " + (isNaN(ud) ? window.UPCOMING_STAMP : ud.toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })) +
+        " from bCourses and email. Times are Pacific unless marked.";
+    }
+    var all = upItems();
+    var LAST = Date.parse("2027-01-31T23:59:59-08:00");
+    var today = dayIndex(NOW);
+
+    // Day by day, today to Jan 31. Multi-day items that already started show on today.
+    var days = {}, order = [];
+    all.forEach(function (i) {
+      if (i.s === null || i.s > LAST) return;
+      var k = Math.max(dayIndex(i.s), today);
+      if (!days[k]) { days[k] = []; order.push(k); }
+      days[k].push(i);
+    });
+    order.sort(function (a, b) { return a - b; });
+    var dayHtml = order.map(function (k) {
+      var first = days[k][0];
+      var at = k === dayIndex(first.s) ? first.s : NOW;
+      var parts = fmtDay.formatToParts(new Date(at));
+      var get = function (type) { return (parts.filter(function (p) { return p.type === type; })[0] || {}).value || ""; };
+      var label = k === today ? "Today" : k === today + 1 ? "Tomorrow" : get("weekday");
+      return '<li class="uday' + (k === today ? " is-today" : "") + '"><span class="kd-date"><span>' + esc(label) + "</span><b>" + esc(get("day")) + "</b><span>" + esc(get("month")) + "</span></span>" +
+        '<ul class="ulist">' + days[k].map(function (i) { return urow(i, "day"); }).join("") + "</ul></li>";
+    }).join("");
+    var later = all.filter(function (i) { return i.s !== null && i.s > LAST; });
+
+    var sect = function (id, title, note, list) {
+      return '<section class="ablock" id="' + id + '"><h2>' + title + ' <span class="count">' + list.length + "</span></h2>" +
+        (note ? '<p class="note">' + note + "</p>" : "") +
+        (list.length ? '<ul class="ulist">' + list.map(function (i) { return urow(i, "list"); }).join("") + "</ul>" : '<p class="empty">Nothing here.</p>') + "</section>";
+    };
+    var of = function (s) { return all.filter(function (i) { return i.section === s; }); };
+
+    $("up-body").innerHTML =
+      '<section class="ablock" id="schedule"><h2>Day by day</h2><p class="note">From today through January 31. Past items drop off on their own.</p>' +
+      (dayHtml ? '<ol class="udays">' + dayHtml + "</ol>" : '<p class="empty">Nothing left before February.</p>') +
+      (later.length ? "<h3>After January</h3><ul class=\"ulist\">" + later.map(function (i) { return urow(i, "list"); }).join("") + "</ul>" : "") + "</section>" +
+      sect("due", "Due soon", "Exams, assignments and forms. Rows with a link open bCourses.", of("due")) +
+      sect("replies", "Replies waiting", "Emails that need an answer from you, or that you are waiting on.", of("reply")) +
+      sect("travel", "Travel", "Each time is local to its airport.", of("travel")) +
+      sect("admin", "Admin", "Housing, money, subscriptions and accounts.", of("admin"));
   }
 
   /* ---------- Links ---------- */
