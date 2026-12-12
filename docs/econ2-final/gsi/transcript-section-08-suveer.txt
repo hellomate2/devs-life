@@ -1,0 +1,356 @@
+Okay, great. So thank you for joining online. I appreciate your flexibility today. So I
+am going to cover, this is section 8 and we're going to cover the firm's decision to rent
+or buy capital. And then we're going to start talking about international trade. And this
+is basically sort of following what we covered in the last section, which was a quicker section
+in person, where we talked about the labor market and we talked about the demand and
+supply of labor. So now we're moving to the next key input for a firm, which is capital,
+right? You've got labor and you've got capital. So what we are going to start with is thinking
+about a firm's decision to rent capital. And when I say capital, I'm referring to maybe
+let's think of it as like a machinery or a piece of like equipment or a robotics equipment
+that's used in the Tesla factory, for example, you can think of that as capital, right? And
+so the question we want to ask is, what determines the firm's optimal quantity of capital? And
+the intuition here is similar to what we saw for labor, which was basically focused on
+the marginal revenue product of labor. And now we're going to talk about the marginal revenue
+product of capital. And so a firm is going to pay or rent capital at a price that equals
+the benefit that they're getting from that piece of capital or that equipment. And so
+that benefit can be thought of as the marginal revenue product of capital, which is basically
+the combination of the marginal product of capital. So how many additional units of capital
+times the marginal revenue, which is basically the additional revenue that you get from that
+additional unit of capital. And that's what gives you the marginal revenue product of
+capital. Okay. And so the rental price of capital is basically the value of that. So
+how much are you going to pay for that? And you'll buy, I mean, you'll rent an additional
+piece of capital. If you are paying a price that at most equals the benefit that you're
+getting, right? Because if you pay a price that's more than the benefit that you're getting,
+then you're not going to make a profit. But if you're paying a price that's lower than
+the benefit you're getting, then you're ultimately going to make a profit and you are gaining
+because then you're getting more benefit than the cost that you're paying for that rental
+capital. Okay. So that's the decision making that we want to focus on from a rental perspective.
+I'm going to summarize. So profit maximizing firm will rent capital until the marginal
+revenue product of capital equals the rental price of capital. And at that point, you stop
+because at that point, if your rental price now goes higher than the marginal revenue product
+of capital, you're not going to want to rent that piece of capital equipment. Okay. But
+if the marginal revenue product is below the rental price, as I was just seeing, then the
+machine costs more than the revenue it's generating. And then you probably don't want to pay that
+rental price for that piece of equipment. Sounds good. So it's basically a decision-making
+criteria that's focused on MRPK and the rental price of capital. Okay. And your decision is
+guided by are you paying a higher price than the benefit? Are you paying a lower price than
+the benefit that you're getting from that piece of equipment? Okay. If there are no questions,
+I'm now going to move to the next slide. So we just talked about rental, which is in the
+short term, right? In the short term, a company might decide to rent capital. But now in the
+long term, we will probably want to buy capital, right? So you want to keep the capital for
+a longer period of time. And that's sort of like an investment decision, right? And so now we're
+going to talk about an investment decision or a buying decision that's focused over a longer
+period of time. So you're no longer renting the capital, you're buying it and you're owning the
+capital. Okay. So since the difference here is really about the time period where for rental
+capital, let's focus on the short term in one time period, for the buying decision, it's focused
+over a period of time or, you know, over a longer period of time. And so now for buying the firm
+is purchasing capital that can be used now and in future periods. But in renting, the firm is
+buying it for that one period. And so you're focused on the marginal revenue product of capital in
+one period. Okay, but as we move towards a buying decision, the investment is sort of the investment
+decision rests on the future MRPK is that you're getting for the period that you're buying the
+capital. Okay, so you're no longer focused on one MRPK, but you're focused on MRPK that you're getting
+over the period of time that you will own the piece of capital that you're buying. Okay, so that's
+the difference. Any questions? We covered rental. We're now talking about an investment decision.
+Renting was focused on one period and one MRPK and buying or investing in the long term is focused
+on MRPK over the period of time for which you're going to buy or own the capital machinery. Okay,
+any questions? If you have questions, you can put them in the chat or just raise your hand and I'll
+call on you. So now the question is when we're focused on the investment, okay, we want to
+again decide what is the condition that determines the firm's optimal level of investment and what
+is the intuition behind it, right? So for rental, we talked about the price equal to the rental
+price of capital or the rental price of capital equals to the marginal revenue product of capital.
+Similarly for a buying decision, we want to focus on the marginal revenue product of capital over
+the buying period or over the period for which you're going to own the capital. And I see a question
+in the chat that's focused on, okay, someone was just asking what is MRPK and maybe you joined
+late, but MRPK is basically the product of the marginal product of capital times the marginal
+revenue of capital. So if you're buying a machinery and it's one machinery, that marginal product is
+one. And let's say that additional machinery generates $20 in revenue, your marginal revenue
+product of capital is 20 times one, which is 20. Okay, so it's basically quantifying the benefit
+that you're getting from the additional unit of capital. And we want to quantify that benefit
+and compare that benefit to the cost, which is the rental price of capital in the short term or in
+one period when you're renting. And when you're buying for a longer period of time, we're going
+to calculate the marginal revenue product of capital for each year that you own the piece of
+equipment. And that's what we're going to focus on right now. Was that helpful?
+Yeah, okay, great. All right, so we talked about renting. Now let's focus on buying. And as I told
+you for buying, we want to now calculate what the future MRPKs are today, right? Because if you're
+buying it today, you want to calculate the present value of the future MRPKs, okay? And how do you do
+that? You basically do it through a discounting formula, okay? And this follows the same logic.
+Like if I ask you, do you want $100 today? Or do you want $100 in one year? Most likely,
+you're going to say that you want $100 today because you can invest it in the stock market and
+you can get a 10% return on it. And so in one year, you'll have $110 as compared to me giving you a
+$100 one year from now, right? And so what I'm trying to say is that if $100 today is worth $110
+in one year from now, what we're basically trying to say is that the future money is worth less today,
+right? So money in the future is worth less than money today, okay? So because of that,
+we want to basically take the future money and we want to discount it to what it's worth today,
+okay? So in the same example that I just gave you, let's say we do 100 times
+1 plus 10%, that'll give you a 110, okay? Because it's basically telling you it's 100 times 1 plus
+100 times 10%, which is 100 plus 10, which is 110. So you know in one year, your $100 is worth
+110. But if you want to calculate what your 110 is today, you basically divide it by the 1 plus i,
+correct? And that'll give you a $100 today. So you want to go from the future value,
+which is 110, you divide it by 1.1, which is the 1 plus i factor. And then you basically get
+today's value, which is $100, okay? So it's basically like rearranging the terms.
+And that's basically what you see here in this formula on this slide here, where MRPK in the
+future time period divided by 1 plus i and i is the interest rate, will give you the present value
+of the future marginal revenue, okay? And this is what we want to compare now to the price of that
+capital. So let me say it again, when we were renting, we only cared about MRPK for one period,
+so we didn't need to discount it. It was the current MRPK, we compared that to the rental price of
+capital. But now what we're thinking about is we're trying to buy this over a longer period of time.
+So we're going to own this capital for more than one year. So you're going to have an MRPK
+that changes each year. But you want to basically discount each of the MRPKs and each year to
+today's value, sum that up, and that'll give you the total MRPK today or the present value of the
+future marginal revenue. And then that is equal to your price of capital. And that is the condition
+that we want to be mindful of when we're deciding if we buy capital instead of renting the capital,
+okay? So it's the biggest difference between renting and buying. Renting is one period,
+buying is over a period of time. And because it's over a period of time, you want to divide it by
+the discount factor to discount it, to get it to today's times. And then you can compare that
+to the price of the capital that you're paying because you're paying that today, okay? And when
+you do that, let's say you have one year, in one year, it's just one plus i, because t is one,
+which is the time period. But let's say now you have MRPK in year two, the formula is basically
+going to be the same thing, but it's going to be one plus i to the power two. If it's in year three,
+it's going to be MRPK divided by one plus i to the power three. So you keep going until you hit the
+time period that you have, you sum up all of those factors, or all of those MRPKs discounted to today's
+times, and then you add it up, okay? And so similarly, the condition holds that if the present value of
+the future marginal revenue is greater than the price of the capital, you're going to go ahead and buy
+the machine, right? Or you're going to go ahead and like own it for a longer period of time,
+because you're getting more benefit than the cost that you're paying for it. But if the present value
+of the future marginal revenues, once you sum it all up, is lesser than the price of the capital
+that you're paying, you're not going to make that decision, because it's not going to be profitable,
+you're paying more than the benefit that you're getting from that piece of equipment that you're
+now buying and owning, okay? So now that we've covered this formula, we can easily think about
+what is the relationship between interest rate and investment, right? Because as you saw here,
+interest rate features in the discount formula, and so if interest rate goes up, and let me pull
+up my pen, yeah? So if the interest rate goes up, okay, what's going to happen? This entire
+term is going to come down, right? Because you're increasing the denominator. And so what that
+means is you're aggressively discounting the future marginal revenue product, so you're making it
+much smaller today. And if this becomes much smaller today, and this remains unchanged,
+then your price of capital is now greater than the present value of future marginal revenue,
+and so you're not going to buy it.
+Excuse me, sorry I have a bad cough, okay? So if the price of the capital now is greater than
+this present value of the future marginal revenue, you're not going to make the investment because
+you're paying more than the benefit that you're getting. And so the relationship here
+is that as the interest rate goes up, your investment decision is saying you shouldn't
+invest it, so your investment is going down, okay? So it's a negative relationship between
+the interest rate and investment, and you're going to see that on the next slide
+here, okay? So this is what we're trying to show here is the negative relationship between
+interest rate and investment, okay? So as the interest rate goes up, you're aggressively
+discounting the future marginal revenue product, so the present value of the future marginal revenue
+product is less so, the price doesn't change, so the price now becomes higher than the marginal
+revenue product, so you're not going to invest it and so it's a negative relationship between
+interest rate and investment, okay? So now the question is what if the purchase price of capital
+falls, what happens to this investment graph? And basically if the purchase price of capital now
+falls, you're probably going to invest more, right? Because it's going to become cheaper to invest,
+and your price is going to get closer to the present value of the future marginal
+revenue product, or even lesser than the present value of the future marginal product, and so you're
+going to invest more, and so you'll see an outward shift in the investment graph, okay? Because now
+at each interest rate, you're basically investing more, so it's basically saying that it's getting
+easier to invest because the capital price is falling, okay? So more projects now are likely
+more profitable because now you've lowered the price. So in this equation, we're basically saying
+that we're lowering this guy, yeah, we're basically saying that we're lowering this guy, okay?
+So similarly, we have an other shock now, which is basically saying what if we say that climate
+change is now going to destroy capital in the long run? What's going to happen in investment?
+Investment is now going to fall, right? Because now what we're saying is that the benefit that
+you're going to get is going to be for fewer time periods, so the present value of the future
+marginal revenue product is going to be lesser, but you're still paying a price for it, but you're
+probably now going to be paying more than the benefit that you're getting, and so your investment
+is going to fall. So this was a negative shock to investment, which was telling you that the
+lifespan of the capital is going down, and this was a positive shock to investment where we were
+saying that the price of capital actually fell, so it became cheaper to buy more capital, okay?
+All right, so now we're going to move to international trade, but any questions here about
+the investment and interest rate relationship, we basically covered the rental decision,
+we covered the investment decision over a longer period of time by using the discount
+factor for each year, remember it's one plus i to the power one, one plus i to the power two,
+if it's year two, we add those two, we sum it up, and we compare it to the price of capital,
+and then we talked about the relationship between the interest rate and investment.
+Any questions? Before we move to international trades, we're going to zoom out even further and
+go away from the firm now and talk about countries. Any questions?
+Is this making sense? Can you give me your thumbs up if it is?
+Okay, great, thanks guys. Okay, so now let's move
+more macro, let's talk about China, and we want to first think about China's production of wheat
+and washing machines, and I want to take you back to the production possibility curve,
+where you can basically see that if China is producing washing machines and wheat and wheat
+is on the x-axis, this is what the production possibility curve looks like, it's bowed outward.
+Okay, the question is why is it bowed outward? It's because as you start to produce wheat,
+the opportunity cost to produce it is smaller, you're giving up fewer washing machines to produce
+more wheat, but as you keep producing more wheat, you're giving up more washing machines.
+To produce more wheat because you're starting with someone who's more specialized than you're
+starting with someone who's less specialized and then even less specialized. And if you remember,
+we did this in the earlier section where we saw different, when you combine different PPCs
+or different slopes for different individuals who you're bringing in your production factory
+or in the market, it was basically something like this, right? You first got someone like this,
+then you got someone like this, then you got someone like this, then you got someone like this,
+and so that's what contributes to the shape of the outward bowed PPC, okay? And I think we
+had done this with either, I think it was like bullfrog and I'm forgetting the other thing,
+but it was flies and there was something else that we had done in one of the earlier sections,
+but it's coming from that PPC section, okay? So this is basically the production
+possibility curve and it's telling you all the various combinations of washing machines and
+wheat that China can produce, okay? But now China wants to compete in the world market and think
+about international trade. And so we want to understand at what rate can China buy or sell
+washing machines and wheat in the international market. And that is a concept called terms of trade,
+which is basically comparing the price of wheat with the price of washing machines.
+So it's basically comparing the price of the x-axis divided by the price of the y-axis.
+And that gives you China's budget constraint and we had done this for an individual when we looked
+at books and when we looked at clothing and I told you that the slope of the budget constraint
+can also be expressed as a relationship of the prices, okay? So the terms of trade here
+can be expressed in terms of the price of x divided by the price of y, which is 400 divided
+by 300. So that's four thirds. And what that's basically saying is that how many washing machines,
+how many washing machines can you give you? Yeah, well, again, I'm going to say this again,
+the terms of trade is basically price of x divided by price of y. And so the price of x is wheat,
+which is 400 divided by 300. So that gives you 4 by 3. And what that's basically saying is if
+you were to give up one washing machine, you can get basically four thirds of wheat,
+which is basically one one third of wheat because wheat is more expensive than the washing machine.
+So actually, wait, I said that the opposite way. Price of x divided by price of y is 400 divided
+by 300. So that's four third. And what that's basically saying is for one unit of wheat,
+you can get basically one one third washing machine, okay? Because the washing machine is
+cheaper. So four divided by three is one one third. And what that's basically saying, I'm saying it
+again is you're basically getting one one third of washing machines for every unit of wheat that
+you give up, okay? Here. So you can basically see it here, price of wheat divided by the price of
+washing machines is four third, which is equal to one one third. And so what this means is that
+one unit of wheat can be traded for one one third washing machines because the washing machines
+are cheaper. So you're able to get more than one washing machine for every unit of wheat that you
+trade. And yes, I saw questions. So is it like opportunity cost? But for trade, yeah, that's
+basically what we're trying to calculate. We're trying to basically compare, but just remember
+that this is a relationship of prices, okay? So it's basically telling you how much you can give
+up for each other based on the relationship of prices. So yes, you can think of it as opportunity
+cost. But in terms of prices, and the formula is the price of wheat divided by the price of
+washing machines because we put wheat on the x-axis, okay? And this is in terms of prices,
+the opportunity cost question would be calculated if we knew the quantity that we were producing,
+then we'd be able to do rise over run based on quantities and get the opportunity cost.
+But that's not what we're focused on right now. We're focused on the relationship between prices.
+And so we're using that to calculate the terms of trade. But it gives you the same relationship.
+Okay, and I'm going to say this once more because I know it may be confusing,
+but basically it's the terms of trade. It's the price of x divided by the price of y,
+which is the price of wheat divided by the price of washing machines.
+And what it's basically telling you is that one unit of wheat can be traded for more than one unit
+of washing machines of a fourth-third washing machines, because the washing machine is cheaper.
+So if you give up 400, you can get the 300 plus 100. Like that's the way I'm thinking about it,
+and 100 of 300 is one-third. So one-one-third of washing machines, okay? So, and again, wheat
+is on the horizontal axis, and the slope of the consumption possibility curve now is negative
+for third, which is basically the price relationship, but it's negative because the slope is downward
+sloping. And now we've introduced the third concept, which is consumption possibility curve,
+which is basically that budget constraint concept that we talked about for an individual, okay?
+So let me pause there for a second. We covered the production possibility curve.
+We covered the terms of trade, which is a relationship of prices.
+And now we're introducing the consumption possibility curve, which is basically
+the slope of the consumption possibility curve is basically the terms of trade.
+Let me highlight that so it's clear to you guys.
+Okay, that's the consumption possibility curve, and the slope is negative four over three,
+which is the relationship between the prices, but with the negative sign because it's the slope.
+It sounds good.
+Production possibility curve, terms of trade, which is a relationship of prices, and it's the
+relationship of prices that determines the slope of the consumption possibility curve,
+which is telling you how much of each good you can now consume and at what prices.
+And so that's determined by the price relationship.
+It makes sense?
+Any reactions?
+Yeah, okay. Great. Again, I'm going to summarize.
+PPC is representing how much you're producing of each unit.
+Now we know the prices.
+So once we have the prices, we can take the price of the good on the x-axis divided by the
+price of the good on the y-axis and get the terms of trade.
+And that terms of trade is basically telling you what the relationship is.
+So how much of one good you can give up for the other?
+So yes, it's like opportunity cost, but expressed in terms of the, but it's derived using the prices.
+And it determines the slope of the consumption possibility curve.
+So how much you can consume based on prices because consumption is about prices and budget.
+Okay, so it's your budget constraint.
+The opportunity cost that we covered for PPC was how much you were giving up of production
+quantities. Okay, so it is similar to the opportunity cost idea, but it's focused on prices and budget
+now because we've been given the prices and we're trying to understand consumption
+patterns for the country, which is represented on the consumption possibility curve. Okay.
+So now the question is, let me erase this.
+Okay, so now the question is, let's say we have three different CPCs, which are the consumption
+possibility curves, and they all have the same slope because their slope is the relationship
+of the prices, which is negative P of x divided by P of y, which we saw was negative four over
+three. So they all are parallel because we had three different consumption possibility curves,
+are three candidates for consumption possibility curves. And the question is, which one of these
+curves represents what's most attainable for China? Okay, and I think we have the question written here.
+Yeah, which of the three consumption possibility curves represents the maximum
+attainable consumption possibilities for China and why are the other two incorrect?
+Who can take a stab at just putting in the chat, which one you think is the correct consumption
+possibility curve? Take a guess.
+Is it one two or three? One two or three? The consumption possibility curve is representing,
+you know, how much you're consuming of each good. And then the production possibility curve is
+telling you how much you're producing. Okay. I got some answer from the chat. Great.
+So I see, I see three of you have said that have picked two. And guess what? Two is the right answer
+because two actually meets the production possibility curve. And it has a tangential point,
+which is point P on the production possibility curve, which means that at that terms of trade,
+which is basically constant on this green line of negative 4.3, China is able to produce washing
+machines and wheat. That is most valuable at that terms of trade. Okay. So there is a possibility
+here of consuming and producing the same amount, but also producing at the amount that makes sense
+in the international market. Okay, that's the way I like to think about it. And so
+here we're describing all of the three CPC is so CPC two is correct because at the tangency point,
+the production bundle is worth the most at the world prices that we were given. CPC one is not
+the right candidate because it's still leaving some production bundles that are more valuable.
+Okay, it's not the maximum CPC. And then CPC three, you know, is outward is further out and
+it's unattainable because you're unable to produce anything at that CPC because your production
+possibility curve is right here. It's like this red bowed outward line, right? So CPC three can
+be thought of like in an infeasible region, it's way out of what's possible from a production
+possibility scenario. Okay. And so CPC two ends up being the right one because it has a point
+on the CPC that represents that production is possible. And it is possible at the terms
+of trade. And so the way it's written on the slide is that the tangency is the production bundle
+worth the most at the world prices. So at what is being traded in the world, you're able to
+produce and meet that. Okay. The other thing I want to mention here is
+once you produce at point P, okay, which is valuable and is feasible given the world prices,
+you're gaining from the trade. And the gains from trade are basically represented
+here. So if I were to draw this highlight, let me get green, you can basically see the gains for
+trade here and here. Okay. And this is what we're trying to prove is that once you're at CPC two,
+you're able to gain these areas that you are otherwise not gaining without trading in the
+international market. But now that you're at CPC two, and by the way, any point on CPC two is
+technically feasible for consumption because it meets that budget constraint, right? So any
+point on CPC two has a slope of negative four point three, which we were told was the budget
+constraint or the terms for trade. So you can be at any point on CPC two. But the next question
+then asks, okay, well, show me your point on CPC two, where you're basically, yeah, where you're
+basically importing wheat, but exporting washing machines. Okay. And that point is basically
+at point C, let me erase the green. Okay. So at point C, if we connect the lines, what's going on?
+Get red. Yeah. So at point C, what's happening is you're producing this much of wheat. Okay.
+But you're consuming this much of wheat. And so you're consuming more than you're producing.
+And so what's going on is your importing wheat, and you're able to be in this area,
+or this gain from trade, as I pointed out earlier in green. So at point C, you're basically getting
+wheat two, but you're producing wheat one. And so this difference is coming from the imports. Okay.
+And also at this point, what's happening is you're producing washing machines here. But you're
+only consuming washing machines here. Right. So what's going on here is you're exporting washing
+machines and participating in the gains from trade. Okay. At a point here, it's the other way
+around. Right. If you were higher up in the CPC, what this is saying is you are consuming more
+washing machines than what you're producing at B. So you will import washing machines. And at this
+point, you're consuming less wheat than what you're producing. So you will export wheat. So it's the
+opposite. Okay. So you basically need to pay attention to the p point and where on the consumption
+curve you are to figure out are you importing or exporting that good and to see if you're benefiting
+from the gains of trade. Let me go to the next slide here. Yeah. Let me erase this.
+Yeah. Okay. So at point P is your point of production, as I just mentioned, at point C is
+your point of consumption. And I'm summarizing what I just said is that at the C point, you're
+basically consuming more wheat than you're producing. And so you're importing wheat. And at that same
+point C, you're basically producing more washing machines than what you're consuming. So you export
+the additional washing machines. Okay. So at that point, you can say you're exporting washing
+machines and you're consuming fuel. And you're importing more wheat because you're consuming
+more wheat than what you're producing. And that is our final slide. So let me pause there. What
+questions do you have? What questions do you have? Does that make sense?
+Yeah. So I see your question about, can you repeat the consuming more washing machine part?
+So what I was trying to say is that at this point here, I'm going to draw it here.
+At point C. Okay. Look at this point. And look at this point where P hits. Okay. And you wanted to
+talk about washing machines. So what I was trying to say is that you're producing, let's call this
+50 washing machines. Okay, because that's where it's hitting P, okay, P production. But you're
+consuming C only 10 washing machines here. So this difference of 40 washing machines,
+what happens to these, you basically export them, right? Because you have more production of washing
+machines than what you're consuming domestically, only consuming 10, but you're producing 50.
+And that's because you're producing at point P, but you're consuming
+at point C. Okay. So you're basically exporting the additional washing machines that you produce,
+but you don't consume. Is that helpful? Did that help clarify the washing machine part?
+Yeah. Okay. So you're basically comparing point B and where it hits the washing machines,
+and then point C and where it hits the washing machines. And depending on which one is higher,
+you're either exporting or importing. All right. Any other questions?
+Sounds good.
+As a quick recap, what we covered today, so we talked about the rental decision for a capital
+purchase decision by a firm. We talked about a buying decision, which is focused on the long-term
+MRPK that you convert to the present value using the discount factor. We talked about the relationship
+between investment and interest rates. We talked about global trade, where we started by reminding
+ourselves of what the PPC is. We then looked at the relationship between prices to understand
+the budget constraint, which is the CPC or the consumption possibility curve. And then where
+the consumption possibility curve hits the production possibility curve, that's the production point.
+And then you compare the production point to any additional point on the CPC for consumption.
+And that tells you whether you import or export. So basically map point B and point C and point
+C can be any point on the consumption possibility curve right here, any point on the green line.
+And then you can basically see, you know, where you are in terms of production and consumption
+for either the good on the Y axis or the good on the X axis. Okay.
+I'm going to stay on for any other questions, but thanks again for joining virtually. Sorry
+for the last minute change. Any other questions guys?
+Bye.
+.

@@ -1,0 +1,450 @@
+section. So today we're going to be talking about capital and international trade. Basically,
+the first question is going to be about capital and here by capital, I mean capital markets.
+And this is going to be pretty similar to labor markets. In the sense that when firms
+are engaging in production, they use inputs, which are usually going to specialize as capital,
+capital and labor. And so you can think that the decision to employ more capital or more
+labor is going to be pretty similar. And the key difference here for capital is that capital
+is going to be usually thought as something that you're going to buy and you're going
+to keep for a while. And so if you buy a machine, you're going to use it for a few periods.
+And the fact that you use that for a few periods, it means that you're going to make profits
+in the future. And so like your decision to like buying a certain machine today affects
+your profits in the future. So you have to make this comparison of like streams of future
+profits to costs today, like investment today. And that's the main difference from capital
+markets and labor markets. And labor markets usually like you have a rental contract. So
+like I rent your labor for a year, or a month, and then I can fire you next month with like
+minimal restrictions. Of course, there is like labor market protections. And then you
+can think, okay, maybe labor markets and capital markets are more similar than it would seem
+at first. And then the second part is going to be on international trade. And it's going
+to be a simple model. We're basically we're going to be thinking about why do countries
+trade? Why do we think that there might be gains from trade by straight efficient? And
+it's going to be a pretty simple, kind of like just basic argument for why country
+straight. Okay, so the first question is going to be suppose that a firm can rent capital
+for one period, what determines the firm's optimal quantity of friends with capital?
+And what is the intuition for this? And so here, it's worth just looking at this decomposition
+Okay, because it's going to be the same thing as last week. Last week, we said, okay, I
+hired a worker for an extra hour. If the amount that they produce in terms of money for my
+company in that extra hour is greater than the greater than or equal to their wage, right?
+Like I have to pay them 10 bucks for that extra hour, then I want them to produce at
+least 10 bucks of value for me. Here's the same thing. If I rent a machine for 10 bucks,
+I want the machine to produce at least 10 bucks of value for me, right? And again, we're
+going to decompose the marginal revenue product of capital into the marginal product of capital
+and the marginal revenue, right? And so again, we're going to have that notion that, oh,
+say that I buy one, sorry, I rent one extra machine, let's say that it's an oven, right?
+So like you are making your Russian making pizzas, you buy an extra oven with that extra
+oven, you can produce maybe 10 extra pizzas per hour, okay? And say that you charge maybe
+20 bucks for each pizza. So what is the marginal revenue products capital? How much do I get
+from that extra machine being bought? I get 10 pizzas and 20 bucks per pizza. So I get
+$200 of value. So I'm willing to pay, right? You could think for renting capital for that
+one day, I would pay $200 of renting that oven, for renting that oven, right? If I have
+to pay less than that, if I only have to pay 100, then I'm making a profit. But then I
+should keep buying ovens, right? Until the marginal revenue product capital, like that
+extra oven that I buy, the last one that I buy gives me exactly in terms of money that
+I get gives me exactly the rental price of capital. So this is like the usual optimization
+condition, where we equal the equates the marginal benefit to the marginal costs, right?
+This is like a recurring theme that if you're optimizing, you have to make the marginal benefit
+and marginal costs equal. And here's the same thing, right? Like the rental price of capital
+is the marginal cost of renting an extra unit of capital. And the marginal revenue products
+of labor is going to be the marginal benefits. How much extra money do I get for renting
+that one extra machine? Okay. Is this clear? This is just a recap of basically last week,
+because here we're studying like rental markets for capital. So this is like fully analogous
+to labor markets. Okay. So just as a recap, if the marginal revenue product of capital
+exceeds the rental price, rancing one more machine increases profits. If it is below
+the rental price, the machine costs more than the revenue it generates. And therefore you
+should drop that machine. Okay. Okay. Now we get to the meat of capital markets. Now consider
+the firm's decision to buy capital rather than rent it. Okay. And what we're going to
+have here is that the question is going to ask us, what is the fundamental difference
+between this two decisions? So rental and buying. And as I hinted at at the beginning,
+when you buy a machine, you have to think they are going to keep it for a few periods,
+right? And the fact they keep it for a few periods, you have to take into account they
+are going to make profits from this machine in the future. And I think here it's useful
+to kind of open a discussion. So let's say that I give you either $1,200 in one year,
+or I give you $1,000 today. Which one do you prefer? If you can, some of you can answer
+this question. I think it's useful to just fix ideas. I think the first one is better.
+Getting 1,201 year. But why? Like what comes to your mind in terms like if I lowered it
+to $1,010, would you choose still the first or the second? I'm sorry. The answer is completely
+fine. This is kind of a personal finance question. I would also take the $1,200 in one
+year, but say that I lowered this now to $1,010 instead of $1,200. Would you still opt for
+the $1,010 in one year over the $1,000 today?
+Maybe no. Okay. Say it.
+It's like $10,000 to little. Too little. Perfect. And so basically, I think what you guys are
+hinting at is the fact that money tomorrow is not the same as money today. And one way
+that you could conceptualize this decision is that if I get $1,000 today, I can put it
+in the stock market and make a return. Say that the return is 10%, then I would have
+$1,100 in one year, if I just invest this in the stock market. So I still prefer $1,200.
+But if the return on this $1,000 is 30%, then I would have $1,300 in a year. And so clearly,
+this is better. So it depends on the rate of interest. It's what this comes down to.
+And so one key thing to think about is how do I convert money from tomorrow to today
+and for today to tomorrow? Okay. So this question here is a little bit more narrow on scope,
+but I think it's useful to just have this in the background so that we understand the
+progression of the question. So renting the firm base to use capital for own period is
+decision depends only on the current MRPK. So the decisions to rent capital, I can think
+of as a repeated decision at every period. At every period, I can wake up and choose
+to rent capital or not. When I buy instead, I'm going to wake up tomorrow and I'm going
+to have that machine. So I don't have the option to backtrack. And so the firm purchase
+is capital that I can use now and in future periods. And so if you think that I'm going
+to have profits tomorrow, I'm going to have a value from this tomorrow, how do I convert
+that value that I'm getting into today's money, right? So investment, therefore, it
+depends on expected future marginal revenue product of capital. And the firm must value
+or discount. We must find the equivalent today money to the future money. We must discount
+the future revenue. So suppose the purchase price of a unit of capital is given, okay?
+What condition determines the firm's optimal level of investment and what is the intuition?
+We're going to have this equation here, okay? And it's going to be basically the intuition
+that we had before of like how to value money to the versus money tomorrow, okay? So the
+thing before going in depth here, right, let's say that I have $5, okay, today. And
+I know that the interest rate is going to be, let's say, 100%, okay? So in one year from
+now, if I put this $5 in the stock market, I'm going to have $10, 100% return. And if
+I wait another year, I'm going to have $20, right? So how do I get from $5 to $10? I just
+have to multiply by $5 by $1 plus i. And i is the interest rate. And the interest rate
+here, since it's 100%, we're going to 100% is equal to 1, right? So 50% is 0.5, 20%
+is 0.2, 100% is 1, the i. And so we're going to multiply by 2. And that's how I get from
+5 to 10, right? But then I can think, okay, I can go the other way around, right? Like
+how much is $10 tomorrow in today's money, right? What is the today equivalent of getting
+$10 in the future? And for that, we just have to divide 10 by 1 plus i, right? So if i here
+is 1, this is 2, right? And I'm dividing 10 by 2, which gives me 5. So in order to convert
+$10 in the future to $2 today, I divide by 1 plus i. Is this clear? Okay, perfect. Now,
+say that I also want to make this sort of comparison with two periods from now, right?
+In order to get from 5 to 10, I have to multiply by 1 plus i squared. So before we had two,
+then 2 squared is going to be 4, 5 times 4 is going to be 20. And so to convert 20 back
+to 5, I have to divide the 20, right? And let me just erase this here. So there we got
+20. 20 here. And we divide 20 by 1 plus i squared. So this is 1 plus i, which is going
+to be 2. Square is 4. So 20 divided by 4 is 5. So to convert 20 to 5, I have to divide
+20 by 1 plus i squared. So now, we're going to think, okay, about the present value of
+expected future marginal revenue products of capital. The marginal revenue product capital
+is how much extra money I'm getting from buying that machine in that period, right? It's the
+marginal revenue product of capital. I can think of this as a stream of future profits.
+So imagine I buy the machine today, tomorrow I'm going to get $10 of profits. Then in the
+next period, I'm also going to get $10, right? Then in the 30th period, I'm also going to
+get $10. And let's say that the machine lasts for 10 periods, okay? For three periods. And
+so our T here is going to be three. It's the expected useful life of capital. Now, clearly
+10 tomorrow is better than 10 two days from now, which is better than 10 three days from
+now. But how do we convert this to today's money? As we were saying for tomorrow or one
+year from now, whatever is the metric for time, we're going to have 10 over 1 plus i.
+Then two years from now, we're going to have to divide by 1 plus i squared. And then
+for three periods from now, we're going to divide by 1 plus i to the third, okay? So
+this is a way of converting this stream of profits. We're going to make $10 each period
+to today's money. We have to convert, like we were doing here, right? We're converting
+back to today's money, okay? Now, if the present value, and this is like the marginal benefit
+of an additional unit of capital, right? Like it's the extra money that I get from an additional
+unit of capital into today's money. And PK is the price of buying that machine today.
+So it's also in today's money, right? So if the present value exceeds PK buying more
+capital, it's profitable. If the PK is higher than this stream of future profits associated
+with that extra unit of capital, then I should drop that machine because it's too costly.
+Now one thing that is important is to note that, let me draw this here, that like the
+marginal products of labor, we're going to have that the quantity of product that I produce
+with capital is concave if you keep the amount of other inputs or like such as labor constant.
+So imagine that you have 100 workers and you already have 100 machines. Then if I get an
+extra machine, that machine is not going to be very useful because you don't have any
+workers to use it. And so the extra machine that I buy is going to be less useful is going
+to produce less extra quantity. And so that's where the concavity comes from. It's like
+at first you have a very high slope, you have a very high marginal product capital, like
+the marginal, the extra unit produces a lot of extra quantity. But then as I employ more
+and more capital, this marginal product of capital is decreasing. This slope is getting
+flatter. Okay. So I think this is like the most complicated concept of this part. So
+if this is not clear, stop me. And then we can like recap. Otherwise, sorry, what is
+P K products of capital? So like more, sorry, this P K here. Oh, yeah. I yeah, sorry, it's
+I didn't say it. It's the price of buying an extra unit of capital instead of renting.
+It's like this machine costs me $100. So it's like this firm is engaging in production,
+but it has to buy the machines that he uses for production from somebody else. It's like
+the restaurant that has like a, it's like the produces pizzas. It doesn't produce its
+own ovens, right? Like has to buy it from somewhere. And this is the price of buying
+that extra often instead of renting it before we're talking about renting here, we're talking
+about buying. Okay, perfect. So this is the more complicated part. And we're going to
+be repeatedly coming back to here to answer the questions. Okay. So first question is
+how does the nominal interest rate affect firms investment decisions? And we want to
+draw the relationship between the interest rate and investment. So we want to have a
+graph where we have the interest rate at here, right? And we have investment here. And we
+want to draw this relation. Okay, so say that the interest rate increases, right? So this
+here is increasing. The error is going up. Each of this terms is increasing, right? Everything
+is in the denominator. And so every one of these terms, like at the bottom is increasing,
+which means that this whole thing, this whole left hand side of the equation is going to
+be going down, right? Because the denominator is getting bigger. But PK is fixed, we said
+before, suppose the purchase price of a unit of capital is given. So it's fixed. So with
+no PK is fixed. But this side just went down, right? But we want to keep equality, right?
+Like we need this equality for optimality to hold. We need this equality to hold. So we
+have to make this right hand side bigger somehow. How can we make it bigger? We need to make
+the marginal revenue of products of capital bigger, right? How do we make it bigger? We
+know that the MRPK is the NPK times the marginal revenue. But the marginal revenue is just
+the price of the product that they produce in the market, right? So that's fixed as well
+in perfect competition. Okay. So the only margin of adjustment that we have is increasing
+the NPK. What we just said here that the NPK follows as capital increases, right? Like
+this slope gets smaller and smaller as capital increases. So how do I get a bigger NPK? I
+need to go back here, right? Like I have to go in this direction. So this slope is bigger.
+So I have to reduce capital in order to increase the NPK, which increases the MRPK, which then
+brings back the equality that we need since this went down to begin with. Okay. So if
+interest increases to keep this equality, I need K to go down. I'm going to adjust my
+capital consumption down. I'm going to invest less because investment is just how much capital
+do I buy? Okay. So we're going to have a negative relationship between the two. As I increase
+the interest rate, I'm going to decrease investment. Is this clear? Okay. So this is
+just summarizing this same logic, right? And then the next question is suppose the purchase
+price of capital goods falls. How will the investment curve shift? So we go back to our
+equation here. Let me just erase some of this so we don't get confused. And so we said,
+sorry, that the purchase price of capital goods falls. So we have that the decay goes
+down. That's the purchase price of capital goods. So we need in order to keep the equality,
+we need the whole right hand side to go down, right? For the whole right hand side to go
+down, I is fixed, right? For now, for a given level of price, we want to know how much capital,
+how much investment we're doing. So we need the MPK to go down. For the MPK to go down,
+for the MPK to go down, we need to go in this direction, right? So that the slope becomes
+flatter. And so if the purchase price of capital goes down, I'm going to invest more. I'm going
+to go to more capital, which makes sense, right? Like the price of capital goes down,
+I'm going to buy more capital for any given level of the interest rate, right? So if I'm
+here, and now the purchase price of capital got cheaper, then I'm going to invest more,
+and I'm going to go in this direction. So the whole curve is going to shift to the right,
+which is what we see here. Buying capital becomes cheaper, more projects are profitable
+at any given interest rate, the investment curve shifts, right? And we can deduce everything
+from this equation here. But again, with common sense, we could also figure this out, but it's
+good to know that the math is here as well. Okay. And then suppose firms learn the climate
+change will increase the frequency and severity of wildfires that destroy capital. Assume this
+news shortens the expected lifespan of capital without changing prices or the MRPK in any
+period that capital survives. How does this investment curve shift? So the question here
+is going to be, okay, imagine that now there's wildfires, which reduce the lifespan of machines.
+And you can imagine that like, okay, this reduces the lifespan. So this becomes zero, right? Like
+we don't have it for periods two and three, you only have four period one. What is going on at
+this left hand side? The whole thing is going down, right? Let me just erase. This whole thing is
+going down the right. Because we're losing some of those extra periods, right? Like this is going
+to zero. And so the whole left hand side is becoming a smaller number. But now this is fixed,
+right? Like the PK is fixed. So I have to keep equality. And so in order to keep the equality,
+I have to have some countervailing force that brings the left hand side up. To bring the left
+hand side up, I need them PK to go up to for them PK to go up, I need capital to go down. Okay. And
+so for if the shortens the lifespan of machines, the marginal benefit is going to be smaller.
+Since the marginal benefit is going to be smaller, I have to just capital downward so that the
+MPK goes up and I keep the equality for optimization. So what happens for any given level of investment?
+I invest less.
+Is this, are these manipulations clear? Like it's all coming from this equation here, right? Like
+always this notion that we have to keep this equality here. Something is moving. Some things
+are fixed. The only margin of adjustment that we have is capital. So how is this shifting the
+investment interest curve? Okay. I think this is all for capital markets. Let me check. Yeah.
+So if you don't understand anything, we can stop here and discuss. We have time. So let me know if
+you want anything here reviewed. Can I expand that the shift of the curve again because I didn't
+catch up? Okay. Perfect. Which one did you get confused about? Like the first one or the second?
+Maybe the first one. Okay. Perfect. So we have here, right?
+You got the interest rates and investment are negatively related, right? As I increase the
+interest rates, investment goes down. Is that clear or no? Oh, yeah. Okay. So now we have this
+relationship, right? And we want to know for a given level of the interest rate, are some shocks
+going to shift this curve right or left, right? And the first shock is that the purchase price
+of capital goods falls. Intuitively, if the purchase price of capital goods falls, they become cheaper.
+So for any given interest rate, I'm going to want to have more investment, right? Like it's
+cheaper to invest. It's cheaper to get capital. So I want to go in the right direction. And this
+is going to be a shift to the right. So this is like the intuitive answer, right? Like this is
+kind of like the usual way that we did it for supply and demand, just like based on vibes.
+Okay. And now we can be a bit more precise and we can think, okay, through the lens of like
+that equation that we talked about before, and we are asking here, okay, the purchase price
+of capital goods falls. So we're going to have that this left, this right hand side is falling,
+right? So that's what the question is telling us. And we want to know what happens to a capital,
+any given level of the interest rate. Let me just erase some stuff. So it's not super
+backed here. Okay.
+So optimality requires that this equality is maintained. But now the right hand side just went
+down by construction, right? Like that that's our, or shock, this went down. We have to keep this
+equality. So to keep this equality, I need the whole left hand side to go down. Is this clear?
+Yeah. Okay. So the interest rate is fixed, right? That's like, or exercise, this is fixed. So the
+only thing that can move is the MRPK. And so for this whole thing to go down, the MRPK has to go down.
+But for the MRPK to go down, what has to go down is the MPK, right? Because the MRPK is just
+MPK times MR. Oh, sorry. MPK times MR. So for the MRPK to go down, I need the MPK to go down.
+But the MPK is just the slope of this curve here, right? So for the MPK to go down,
+what I need is capital to go up, right? Because it's the slope. So if capital goes up,
+the MPK, the slope is getting flatter. And therefore, we're going to have a lower MPK.
+Does this make sense? Yeah, I understand now. Okay, perfect. Because then this means that like
+capital has to increase, right? So if PK goes down, capital has to increase
+for a given fixed level of the interest rate. So it's exactly this for a fixed level of the
+interest rate. So at this line here, we need more capital for any given level of the interest rate,
+we need more investment. And so we're all going to shift to the right, right? At this level. And
+so the whole thing shifts to the right. And it's the same thing for the second one, right? Like the
+second one is just, okay, instead of the price of capital getting cheaper, now we're going to have
+fewer years of machine, which is just making the whole left hand side smaller. If the whole
+left hand side gets smaller, this is fixed, this is fixed. Then I need the MPK to go up, right,
+to compensate and keep the equality. Because then the two things are going to cancel out.
+And for the MPK to go up, then capital needs to go down, which is just the opposite shift.
+Okay.
+Okay. Thank you. No problem.
+Okay. So this is for capital markets. So the big takeaway is they look very similar to labor
+markets. The key thing is that capital is what we call a dynamic. Good. We have like this dynamic
+considerations. There is like, as time passes, capital is going to still be there. It's going to
+depreciate. So I have to make these considerations about the future when I'm talking about capital.
+Okay.
+Okay. And now we turn to international trade. And what we're going to do here is kind of think
+through one, what can a country produce? Two, if it brings that production to world markets,
+how much money can it get? And three, with that money that it gets, what are the feasible
+consumption points that it can achieve? Okay. And so let's do this. Consider China's production
+of wheat and washing machines. We need to draw China's production possibilities curve
+with wheat on the horizontal axis and washing machines on the vertical.
+Assume there are gains from specialization. Why does the PPC have the shape? This is something
+that like we saw, I think in the second section. If you remember, I think it was like Jeremiah and
+bullfrog, good, the question, something like that. And we saw them like, Oh, if there is specialization,
+the production possibility curve is going to bow out, like out, right? Like it's going to be
+this concave shape, because we're going to put the person that is most efficient at producing the
+good on the x axis first here. And then we're going to have like this curve shape. Okay. So this is
+why the PPC has the shape. So yeah, this is just summarizing at the extreme shifting a few
+resources towards another good has a relatively low opportunity cost. So like if I want some more
+weeks here, I have to sacrifice very little washing machines. But as I get, as I produce more and more
+wheat, I have to sacrifice more and more washing machines. Okay. So the first, so we've introduced
+the PPC, right? Now we're going to introduce the TOT, the terms of trade. And the terms of trade
+are just going to be equal to the price of the good in the x axis
+over the price of the good in the y axis. This is a term of trade. And the prices here are going
+to come from world markets. Okay. So say that the price of wheat is $400 per unit and the price
+of washing machines is $300 per machine. Then the terms of trade are just going to be
+$400 over $300, right? Because we put the wheat on the x axis. And we're going to have this is
+equal to three over four, sorry, four over three, 400 over 300 simplifies for over three. Okay.
+And this four over three can be thought as like this opportunity costs, right? It's that one unit
+of wheat can be traded for four thirds of a washing machine, right? So in order to get one
+extra unit of wheat, I have to sacrifice four thirds of a washing machine to like a little bit
+more than one washing machine. I have to sacrifice. One other place where ratios of prices come up,
+right, is in budget constraints, right? Remember, in a budget constraint, we have like good A
+and good B, right? And we say that the slope of the budget constraint is going to be P of B
+over P of A is the price of B over price of A. Negative, right? Because it's a dollar sloping curve.
+Now, this is important, right? And another thing that is important about budget constraints is that
+every point on this line costs exactly the same amount of money. You can like do the math to like
+show this to yourselves, but you can trust me on this, like every point on this line costs the same.
+They are all like spending all the income that I have, right? This is a budget constraint. This
+is like sets of feasible points for consumption. All of these costs the same, okay? So now we're
+going to introduce a third object with beyond the production possibility curve and the terms of
+trade. We're going to introduce the consumption possibility curve, okay? And the key thing to
+note here is that the consumption possibility curve has to be a budget constraint, right?
+The budget constraint is exactly which points are possible for me to consume.
+And we know that the slope of the budget constraint has to be the price of the x-axis
+over the price of the y-axis. And so we know that the slope of the C, P, C, the production
+possibility curve has to be equal to minus P of x over P of y.
+And so this is going to be equal to minus the terms of trade,
+because that was the definition of terms of trade, right? Like it's P of x over P of y.
+So we know the slope of the CPC, right? Now imagine that this here is my
+consumption, my PPC, right? Like it's a production possibility curve. The production
+possibility curve tells me all the points within this production possibility curve
+are attainable as production points, right? Like I can produce them myself.
+So if I can produce them as a country, I can consume them as a country, right? Like it's
+attainable for me. So clearly, every point that is inside the production possibility curve
+has to be within my budget set, right? So somehow this line here must be wrong,
+because there is points in my production possibility curve that are above the points
+that my budget line is telling me that are attainable consumption points. So this line must be wrong.
+Okay, so a CPC that intersects the PPC twice is wrong. Is this clear?
+If it's not stop me.
+I'm sorry, I didn't understand. Okay, sounds good. Let me try to explain it differently.
+Okay, so we have two objects here. One, we know that the CPC has a slope, the terms of trade, right?
+So we know this slope, because we know that the CPC is a budget constraint,
+and so its slope has to be the ratio of prices, which is the terms of trade.
+So we know that the CPC has to have a certain slope. A slope is just this angle here, right?
+That's the slope. And so we know that every candidate CPC has to be like this, right?
+It has to be having the same slope. Is this clear?
+Oh yeah, it's clear. Okay, so these are the three cases, right? A CPC that intersects with the PPC
+twice is this one, right? Like it's intersecting with the PPC twice. There is one, let me actually
+move this one here. Let me do this parallel, sorry. This one's parallel, tangent, sorry.
+And then it intersects with the PPC once, right? And then there is another one up here,
+I'm trying terribly, sorry.
+There is this one here, right, that doesn't intersect the PPC at all.
+Now, as I said before, for any given CPC, because this is a budget constraint,
+because the prices are fixed at the world market, every point on this candidate CPC
+costs the same, right?
+So this point here costs the same as this point here. And one thing that is important
+is that if this point here costs the same as this point here, right, I could just produce
+exactly this point here, sell it at world markets and buy this other bundle here.
+Does that make sense?
+Oh yeah, okay.
+Okay, so I can produce this, sell it at world markets and it costs the same as this one,
+so I can buy this one now.
+But the thing is, if I produce exactly this amount, I can still produce more of both.
+I can still go in like this direction here, right? Like I can still go in this way here,
+because there is some other attainable point.
+And so I can do better, right, than this.
+So this cannot be right, because I can always do better than this.
+I can consume any point on this line and still produce more, so that cannot be optimal.
+So this one here cannot be optimal. Is that clear right now?
+So the second case and the third case can be the optimum.
+We're going to get to that now.
+This one here, right, is the third case, a CPC that does not intersect the PPC at all.
+Now, in order for you to consume any point on this line, you have to have this amount of money,
+right?
+But in order to have this amount of money, I have to produce some point on this line,
+because I can sell it at world markets exactly for the price that every other
+point in this line costs.
+But clearly, my production possibility curve is here, right?
+It's like this curved line here.
+So there is no point in this line that I can produce.
+There is no way that I get this amount of money.
+So this one cannot be either the CPC.
+Why?
+Because there is no point that I produce that gives me that much money.
+So those points are not attainable for me.
+Okay.
+And so the correct CPC has to be this one.
+Why?
+Because it's tangent to the PPC.
+So there is at least one point.
+It has one point in which I'm producing that amount.
+I can sell it.
+And then I can buy any other point on this line.
+Because all the points on this line cost the same.
+So I can just produce it, sell in world markets, and buy any other point on this line.
+And actually, I can buy any point under this line because those are strictly cheaper
+than the points on this line.
+Okay.
+Okay, thank you.
+Perfect.
+So this one's correct, right?
+So like for me to get the consumption possibility curve,
+I have to have the line that is tangent to the PPC.
+So constructing everything again, what do I do?
+I have the PPC.
+So this is points that are feasible versus points that are infeasible.
+Then I note that the CPC has to have a certain slope,
+which is the terms of trade, because it's a budget constraint, right?
+Like the CPC is a budget constraint.
+It cannot be this because it's strictly dominated by some better points.
+It cannot be this because I cannot reach it.
+It can only be this one, which touches at exactly one point.
+So I'm going to produce exactly at that point, sell it at world markets,
+and then every other point on this line is going to cost exactly the same as my production point.
+And then I can achieve any point under this line.
+So this whole area here, sorry, this is terrible.
+This whole area here is going to be attainable, right?
+And so before the only points that were attainable
+were the ones that were within this production possibility curve.
+With trade, I expand this to have extra points.
+So I pretended this is tangent.
+I also get this extra area here, right?
+This is extra points that I can choose now because of trade.
+And because choosing from a larger set is always strictly better, right?
+Like if I get to choose from more things, I'm better off.
+Then this area here is exactly the gains from trade.
+Okay, so trade is good because it increases a set of consumption points
+that I can achieve as an economy.
+Okay, so this is like the main takeaway here.
+And here it's just explaining.
+So all three CPCs have the same slope,
+and we're just trying to pin down how far out each it has to be, right?
+So we rule out CPC1, rule out CPC3, and we say that CPC2 is the correct one.
+So which of the three consumption possibility curves represents the maximum attainable
+consumption possibilities for China?
+It's CPC2.
+And here is just like a recap, okay?
+So CPC2 is correct.
+The tangency is the production bundle worth the most at world prices.
+So this is the production bundle that is worth the most at world prices.
+CPC1 leaves some feasible production bundles more valuable,
+so it cannot be the maximum CPC, and this one is not attainable.
+So it's not the correct one.
+And trading along this line here permits gains from trade.
+Okay, and then the last question is,
+"Suppose China exports washing machines and imports wheat?"
+Which point in this graph is a consumption bundle
+on the correct CPC relative to its production bundle?
+So like, remember that any of these points here is attainable consumption,
+and we want to talk about when are we exporting or importing, right?
+So imagine that I'm choosing this point here, right?
+So I produce here, and I choose this point here.
+Clearly, I am producing less washing machines than what I consume,
+right? Like this is the consumption point,
+this is the production point, and the production point is lower than the consumption point.
+Therefore, I must be importing washing machines at this point.
+But the question asks, "Please tell me one point
+where China is exporting washing machines?"
+So it cannot be this one, right?
+Now I imagine that it's this one, C, right?
+Clearly, at this consumption point, I am consuming more wheat
+than I produce of wheat.
+So I'm an importer of wheat.
+But at the same time, I'm producing more washing machines than what I consume.
+And therefore, I'm exporting washing machines, right?
+Like if I'm consuming less than what I produce,
+it's because these extra washing machines are going somewhere,
+and this somewhere is world markets, okay?
+So C is the point in which I'm exporting washing machines.
+And this is exports, and this is imports.
+And imports, okay?
+And this is all that I had to say for today.

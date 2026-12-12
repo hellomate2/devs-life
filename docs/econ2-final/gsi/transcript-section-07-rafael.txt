@@ -1,0 +1,567 @@
+So today we're going to be talking about labor markets, which is nice, because labor
+markets are what I do my research on, so like for me it's an exciting topic, and hopefully
+you guys are going to find it interesting as well.
+So what are labor markets?
+Labor markets are markets for labor, as the name says, right?
+And so, these are going to be markets in which workers and firms are going to trade
+a good, okay, a service, which is labor.
+And labor is just how much work you're providing for a firm, okay?
+So this is an unusual market, in the sense that here the workers, the individuals, are
+going to be the people who are supplying the good, right?
+So workers are the ones that are going to be defining the supply curve, whereas firms
+are going to be the ones demanding those services, right?
+They are going to be demanding labor, okay?
+So if you were to draw the supply and demand diagram for labor markets, right, you would
+have the demand is coming from firms, right?
+And you can think of a worker here, okay?
+So in the usual product market, right, like when we were talking about the supply and
+demand for some good, what do we put in the Y and X axis?
+We put P and quantity, right?
+So the prices and quantities.
+What should we put in the Y and X axis in this market here?
+Can one of you tell me?
+Yeah, Nicole, I see that you unmuted, but I don't hear it.
+If you want to answer it, no, I can't, but maybe it's my problem.
+I don't know Jennifer if you can confirm that we can't hear Nicole.
+I can't hear Nicole.
+Okay, so Nicole, if you want us to answer in chat as well, it's completely fine.
+So the question was, what should we put in the Y and X axis here, like what are prices
+and quantities in the labor market?
+Yeah, perfect, wage and quantity of labor.
+So wages are going to be the prices here.
+And the quantity of labor is going to be the quantity, right?
+So we can put wage here and we can put labor here, okay?
+So this is the basic labor market diagram, right?
+So this is the representation of this market here.
+You can think of this as just, we have supply and demand.
+We know how to use those tools and now we're trying to apply it to a different setting
+to see if we can make predictions, if we can make statements about the labor market using
+the models that we already know, okay?
+So first question, done.
+Vertical axis, the wage, horizontal axis, employment, and labor supply and demand intersect at the
+equilibrium wage and employment.
+Amazing.
+Now they want us to draw the demand curve.
+The demand curve as in a product market is going to be down, it's sloping and it's going
+to be referring to firms.
+Now we have this question here, why does the curve take this shape, okay?
+The reasonable answer, right, is like, okay, I'm a firm.
+If I see wages are being lowered, right, if wages go down, I want to hire more people
+because it costs me less to hire more people, right?
+So it makes a lot of sense intuitively.
+But we should think of this more formally, okay, and I'm going to try to walk you through
+the reasoning now.
+Okay, so remember from the firm maximization problem, okay, that, like, for a firm to be
+profit maximizing, their marginal revenue has to be equal to marginal cost, okay?
+It was the reasoning that, okay, the extra amount of money that I make from an extra unit
+and a product market has to be exactly how much it costs me to produce that extra unit.
+Now we have kind of a similar argument here, but we want to talk about the marginal benefit
+of hiring a worker versus the marginal cost of hiring a worker that has to be the same,
+right?
+So the marginal revenue associated with hiring an extra hour of labor from a worker has to
+be the same as the marginal cost that I have of hiring that worker for an additional hour.
+So one thing is simple, right?
+What is the marginal cost, the extra cost associated with hiring an extra hour of work?
+Can one of you tell me?
+Maybe Jennifer the same?
+Like the question is, how much does it cost for me to hire an extra hour of work?
+It costs me exactly the wage, right?
+That's marginal cost.
+But how much money do I get from hiring that worker for an extra hour?
+That's the marginal benefit that I want to calculate, right?
+But workers don't give me money directly, right?
+Like workers produce products, right?
+So you can think of a worker as something that like some person, right, who goes in the
+firm and produces maybe two units of the product that the firm sells, right?
+So you can think of this as the marginal product of labor.
+The marginal product of labor is how much extra product does an extra unit of labor give me?
+And you can think, okay, maybe this worker if I hire them for an extra hour, they're
+going to make two units of my good.
+Maybe they're doing two computers, and if you're like a worker in a factory making laptops,
+okay?
+And then you can think, okay, now that I have these products, how do I convert them to money?
+And I convert them to money by selling them, right?
+Which is going to be the marginal revenue.
+It's how much extra revenue do I get from that additional unit being sold?
+So let's say that it's $5, right?
+The price is $5, the marginal revenue is $5.
+And hiring that worker for an extra hour gives me extra revenue equal to $10.
+This reasoning here that we had before that says firms in order to be profit maximizing
+have to be equally marginal benefit to marginal costs.
+In labor markets, they come down to equaling the marginal revenue product of labor, that
+is how much extra money does hiring an extra worker for an additional hour gives me to
+the cost of hiring that the worker for that additional hour, which is the wage, okay?
+Any questions here?
+Okay, so now we have this relationship, okay?
+And basically we know that for a given level of the wage, I know how much my MRPL has to
+be, okay?
+But the key thing that I have to characterize now is how does this MRPL relate to demand,
+right?
+Because this is what we're trying to answer here is like labor demand, why is it dollars
+sloping?
+And the way to think about this is like in product markets, right?
+We have that demand is dollars sloping because the willingness to pay that people have for
+products is dollars sloping, that is, it goes down as I consume more and more.
+So you can think, okay, basically, imagine that you have an ice cream, right?
+I'm willing, for the first unit of ice cream that I consume, I have a very high willingness
+to pay, maybe $10, right?
+But then as I consume more and more ice cream, I'm willing to pay less for that extra unit,
+maybe like after my fifth ice cream, I'm only willing to pay two bucks for the unit, right?
+And so demand here is willingness to pay, and it's going down because willingness to
+pay is going down with the amount of quantity that I'm consuming, okay?
+Now, what's going to happen here is that the willingness to pay that firms have for a worker,
+okay, is exactly how much money that worker is going to make them in that hour, right?
+Like the firm doesn't care about hiring the worker, they care about how much extra revenue
+they are going to get from that worker.
+And so, actually, the MRPL, which is defined exactly, is how much extra money does that
+worker make me in an hour, okay?
+It's going to be exactly the demand curve in a labor market diagram, okay?
+So we're going to have exactly the demand in the labor market diagram is going to be
+the MRPL, okay, which is, again, exactly the willingness to pay that firms have for the
+additional worker, okay?
+Now why is it downward sloping, okay?
+First, we have the MR, so the marginal revenue we know from product markets is going to either
+be constant when there is perfect competition, or it's going to be downward sloping in case
+of monopoly, okay?
+And we also know that marginal products of labor is also going to be downward sloping.
+Why do we know this?
+It's because imagine that you have a hundred machines, okay?
+If you put a hundred workers with those hundred machines, they're probably going to be pretty
+productive, right, so machines and workers.
+They're going to probably be pretty productive, those hundred workers.
+But now imagine that I put 200 workers instead of 100.
+All of a sudden, these workers are having to compete for any given machine, right?
+And so you have two workers per machine.
+You can imagine that these two workers per machine are not going to be as productive,
+right, as the first workers, because they didn't have to compete for machines.
+And so as I hire more and more people, the amount that each worker is producing goes
+down, so the marginal worker, the extra worker, is going to be less productive than the previous
+one.
+And so the marginal product of labor is decreasing in employment.
+So as I increase employment, the productivity of my workers goes down for the same number
+of machines.
+So we now know that the marginal revenue is either constant or dollar-sloping in employment.
+And the marginal product of labor is dollar-sloping in employment.
+So a product of two dollar-sloping things has to give me exactly a dollar-sloping curve,
+okay?
+So demand is dollar-sloping.
+Is this clear?
+Just to make, just to make sure I understand it, so the demand curve is downward-sloping
+because MR and MPL are both downward-sloping.
+So the product of them are downward-sloping, so the demand is downward-sloping.
+Exactly.
+Perfect.
+Okay, same key.
+Yeah.
+The product of two decreasing functions is decreasing as well.
+So this is why the MRPL is decreasing.
+Yeah, so if you know that the demand is the MRPL and you know that the two components
+of MRPL are downward-sloping, then the demand also has to be down-sloping here.
+So kind of get back to like the simplest thing that we had at the beginning, which we basically
+said, yeah, it makes sense that wages go down, firms are going to want to hire more workers,
+right?
+It's like very intuitive.
+But now we've proved it basically by one pointing out what is the profit maximization
+position for firms, right, then we basically have, okay, given that certain wage, the MRPL
+has to be equal to that wage, right?
+So we can think of like wages equal to MRPL, MRPL.
+And so we can plot in this same graph here with wage or MRPL in the y-axis, we can plot
+exactly the MRPL curve, which varies with employment, and it's down-sloping because the
+components are down-sloping, okay?
+So this is kind of how we get this.
+But the MRPL is exactly the willingness to pay that firms have for workers.
+It's exactly how much money does that worker make, me in an extra hour of work, okay?
+So this is for labor demand.
+Now for labor supply.
+So how does the household decide how much to work, right?
+And why do we normally draw labor supply as upward-sloping?
+So those are the two guiding questions here, okay.
+So to understand this, we basically have to go back to the rational spending rule, right?
+The rational spending rule basically told me that the marginal utility of a, right, over
+the price of a has to be equal to the marginal utility of b over the price of b.
+So this is just a statement about how much of each product do I have to consume given
+their prices, right?
+And why is this the case?
+It's basically a relationship that is telling me like how much, how many dollars price do
+I have to pay for an extra unit of utility if I invest in good B or like if I buy more
+of good B and how many dollars do I have to pay for an extra unit of utility if I pay
+more for good B?
+If I can get more utility for cheaper, right, so if this equality here doesn't hold, if I
+can get more utility for cheaper with good A, I should just reallocate some funds that
+I put in good B and put them in good A, right?
+So that's why in order for it to be rationally spending, you have to have the inequality holds,
+otherwise you could reallocate your money and make more utility, right, which would make
+you better off, okay?
+Now how does this apply to labor markets?
+You can think of the counterpart of work, which is leisure, right, as kind of a good.
+So leisure is just your free time, okay?
+Leisure is your free time.
+And you can think of leisure as a good that you can purchase, right?
+So the same way that you can buy a banana, you can buy apple, you can buy free time, okay?
+And that free time is going to have a price, right?
+What is the price they'll pay for free time?
+Is the opportunity cost they incur, which is exactly your wage, right?
+In order for you to have one extra hour of free time, you have to work an hour less.
+And if you work an hour less, it costs you exactly W, it costs you the wage.
+So the price of leisure is the wage, okay?
+So this allows us to make progress, right?
+How those choose between two goods, consumption and leisure?
+The price of leisure is the wage.
+And with the rational spending rule, we can get this relationship between marginal utility
+of leisure and the marginal utility of other goods, okay?
+Now, how can we make this something that is actually informative?
+We have to think of what we had thought about before in other sections, which is, okay,
+usually with a good, I have like decreasing marginal utility from the good, right?
+So you can imagine, okay, this is leisure in the x-axis, and this is utility in the
+y-axis, okay?
+As I consume more leisure, okay, as I have more and more free time, I'm happier, right?
+Like I love free time.
+I don't want to be working, I'm going to want to consume more and more leisure.
+So your utility or well-being is increasing, is an increasing function of leisure.
+But usually, we assume that goods, right, are such that the first unit of leisure that
+I consume, so like if I'm working 12 hours, reducing from 12 to 11, it gives me a lot
+of benefit, because I had very little free time to begin with, so that extra unit of
+free time is very valuable, right?
+But as I get another unit of free time, the extra vertical increase that I see here is
+smaller, right?
+So like this guy here is smaller than it is bigger than this guy here, okay?
+And so the marginal utility of leisure is decreasing with leisure, right?
+So now this kind of lets us draw a relationship between the wage, right, and the amount of
+leisure that I'm going to consume, and therefore the amount of work that I'm going to provide.
+So one plausible mechanism through which the labor supply could be increasing is imagine
+that I increase the wage, right, and we know that we have to keep this equality here because
+of the rational spending rule, okay?
+If I increase this wage, the way that I can have to keep this equality is either I have
+to increase MU, right, or I have to decrease MUA, okay?
+So those are the two options that I have.
+Either I increase the marginal utility of leisure or I decrease the marginal utility
+of A for this equality to be kept, okay?
+Now how do I increase the marginal utility of leisure?
+We know that the marginal utility, these jumps are getting smaller and smaller.
+So for the jumps to get bigger, I have to basically have less leisure.
+So as the wage increases, there is this force, okay, that tells me you should work more
+and consume less leisure.
+So this is kind of like the reason why maybe we would expect that as wages increase, I
+will supply more labor, okay?
+So the thing is that this is not super, super simple, okay?
+Because there is a substitution effect and an income effect, okay?
+In product markets, so like we were talking about bananas, bananas and apples, we have
+that the substitution effect is the higher wages, sorry, the higher price of an apple
+or higher price of a banana is going to make people choose the other fruit, right?
+That's a substitution effect and the income effect tells me that if the price of a banana
+rises, I'm going to be poor overall.
+I'm going to have less money overall and so I should consume more of everything.
+So in usual product markets, what we're going to have is, okay, imagine I have good A and
+good B and the price of good A goes up, right?
+Then I should consume less of A and more of B via the substitution effect.
+But now I'm poor, right?
+So I have less income and that should force me to consume less of both.
+So I should consume less of A and less of B, okay?
+And so the effect on B is ambiguous.
+I don't know if I'm going to consume more or less of B because there is one force that
+brings me up and one force that brings me down.
+Now if we're talking about leisure and some other good, let's say C and the price of leisure
+goes up, which is the wage, right?
+Wage goes up, the price of leisure went up.
+The substitution effect is still the same.
+It tells me that I should consume less leisure and I should work more, right, for a given
+increase in the wage and it tells me that I should buy more of other goods, right?
+Maybe I should buy more bananas because now I have more money.
+But the income effect, interestingly, is that now because the wage is higher, I have more
+money.
+I'm richer.
+So for usual goods, if I increase the price, the income effect tells me that I'm poor.
+But for leisure specifically, it's this type of good that when I increase its price, I'm
+actually richer.
+So I should consume more of everything, right?
+And so as wages increase, there is this unequivocal increase in consumption of goods.
+But there is this ambiguity with how much leisure I should consume.
+And therefore, there is an ambiguity in how much employment I choose, right?
+And so this kind of tells me that basically for the supply to be upward sloping here,
+we need the substitution effect to dominate, okay?
+We need that people want to consume less leisure because the wages went up.
+If they want to consume more leisure because the wages went up, then they're going to work
+less, okay?
+And you would have a downward relationship.
+So the net effects is ambiguous, okay?
+So theoretically, we cannot pin down what is the slope of the supply curve here.
+But we assume an upward sloping supply curve because basically if we go to the data and
+try to estimate supply of workers and we make experiments or like we give them different
+amount of money and we see like what are their work choices and if they want to work more,
+we see that people actually choose to work more and the wages are higher, right?
+And so we see this upward sloping relationship in the data and that justifies us assuming
+it here, okay?
+But theoretically, it's ambiguous because income and substitution effects pollution
+different ways.
+This is a somewhat complicated step.
+So if you want to stop me and ask questions here, yeah, Jennifer?
+So in these cases, we assume that substitution effect is more dominant.
+So the supply curve is upward sloping.
+Exactly, yeah.
+Okay.
+Yeah.
+And we assume that because we are justified by real-world estimates of data that we can
+see that like when you give higher wages to people, they work more.
+So we see that when we give higher wages to people, they work more.
+And so we see that the supply is upward sloping.
+And Nicole asked on the chat, "For the exam, do we need to explain in the mathematical
+way, or are we good with intuitive explanation?"
+As usual, intuitive explanation is pretty, it's okay.
+It's good to just know these intuitions, right?
+That it's coming from the rational spending rule, but like explaining substitution income
+effects is just like with words, so that would be enough.
+And since we assume that the substitution effect is more dominant and the supply curve
+is upward sloping, we are explaining the shape of labor supply curve.
+Should we also mention the income effect, or should we only mention the substitution
+effect?
+I mean, for the most complete answer, it's good to mention both, and you'll say that like
+in the data, we see a presuming, but the reason why we would justify upward sloping
+here is substitution effects, yeah.
+But yeah, basically like here, you can say like theoretically, it's ambiguous, but when
+people like to then verbal exercise and estimate in the data, it's increasing.
+So we assume it's increasing, but it's good to know that there is some tension here like
+theoretically at least.
+Okay, so this is kind of like the theory, right?
+So like how do labor markets work under the competitive benchmark?
+There's some things that like I just want you to note that are kind of weird here, like
+perfect competition in product markets kind of assumes that goods are similar to each
+other, right?
+So like a banana is a banana, so don't really care who is producing it.
+And that lets you like trade off, I think in class I use like the Bulbashop example where
+if you have a street with 10 Bulbashops and you try to increase your price, then everybody
+is going to go to the next door of Bulbashop because everybody has the same product.
+That's perfect competition, right?
+But in labor markets, it's kind of strange to think of perfect competition.
+You'd have to think that the workers are all perfectly substitutable, right?
+So that's one weird thing.
+We kind of have to make some like ad hoc assumptions saying that, okay, we will allow
+decreasing supply curves.
+We have to make that assumption that like the marginal product of labor is decreasing.
+So just keep in mind like the kinds of assumptions that we're making here.
+And like maybe you think that perfect competition is not a good benchmark and the firms actually
+have market power.
+So they are like kind of like a Monopoly, which in this case would be a Monopsony.
+You don't have to know this for the class, but like there's many ways in which the competitive
+benchmark can fail in labor markets and that shows up in terms of like how good the predictions
+of this model are in the data, which is something that if we have time at the end, I'm going
+to discuss a little bit more, okay.
+So now we have practice questions, which is basically the usual drill.
+So we're going to have supply and demand.
+So demand is sloping down, supply is loping up, right?
+And we're going to basically want to see an event and be able to trace out which one should
+shift, right?
+So how would you expect the market for home health aids to be affected by the aging of
+the baby boom generation?
+So we have that people are getting older, right?
+There is a huge cohort of people because there was a baby boom.
+So like you can think of like the population pyramid, right?
+So like it was like this back in the day, there was a lot of like people being born in
+the baby boom, right?
+I don't know if you've seen this before, but this is kind of like the age in the x-axis
+and then like how many people there are is like how like wide this distribution is.
+And as time passes, you can imagine like this thing here is moving up.
+And so you have the baby boom of people getting older and older, okay?
+And so you're going to have a huge surplus of elderly people, okay?
+And now, so there is more elderly people, right?
+Do you think this affects the supply of health aids or the demand for health aids?
+Remember suppliers are workers, demand is their firms.
+Supply could be affected.
+I'm not ruling it out because it could be that this baby boomers were the people who
+were providing services in the market, right?
+And now they're retired.
+There will be a way in which people are getting out of the labor market and then supply which
+shifts left.
+But here I think there is something a little bit more obvious going on, which is like
+the home health aids are targeting older people, right?
+Like they provide services to older people.
+So if there is more older people, there is going to be more demand for the services.
+And because there's more demand for the services, there is more demand for workers that work
+exactly in the services.
+Does that make sense?
+Okay, and so we're going to have that demand is going to shift to the right.
+For any given level of the wage, I want to hire more people as an employer.
+And we can think of this through the MRPL, right?
+We know that this demand function here is the MRPL.
+And we know that the MRPL is the product of MR and the marginal product of labor, right?
+Baby boom generation getting older doesn't really affect the technology here, the production
+technology.
+So it doesn't affect how many elderly people a given health aid worker is helping, right?
+But it affects the marginal revenue because it affects the price of the services.
+So it becomes more profitable for the firm to provide services here to hire an extra home
+health aid, right?
+And so because this is increasing, the MRPL increases for any level of the wage, right?
+Sorry, yes, just that the MRPL increases.
+So that was a little bit in precise of my end, but the MRPL increases.
+And so you can think of like, since the MRPL increases and this is the MRPL, we see an increase
+here, right?
+Shift to the right.
+Is this clear?
+How like you can think through the math to do the shift as well?
+If you have questions, stop me because we do have time, so otherwise I continue.
+Okay, so we see that, sorry, we see that relative to the previous equilibrium, what we have
+is that wages go up, right?
+And labor goes up as well.
+So we know that employment goes up, wages go up, and we have a right where shifts in demand.
+So this is, for example, in this slide here, okay?
+Okay, question two, what happens to the market for home health aids if the government titans
+certification requirements, making it harder to qualify to get these jobs?
+Does it affect workers or firms?
+Can anybody tell firms, does it affect firms?
+You imagine like you are wanting to be a worker in this industry, right?
+Being a home health aid.
+And now it's harder to get a certificate that tells you you're qualified to do this.
+I think this supply will be lower.
+Yes, exactly, perfect.
+So this is how you think, right?
+It should be the supply is going to the left.
+And this is perfect.
+Why?
+Because for any given level of the wage, now workers provide less services because now
+they have to go through the hustle of getting a certification, right?
+And so you see a decrease in employment, but an increase in the wage.
+Another way of thinking about this is like, maybe you've never asked yourself why some
+professions are very keen on constraining the supply of workers in their own occupation.
+One clear example is for example, lawyers, right?
+In order to be a lawyer, you have to pass the bar exam.
+It's not easy.
+People fail.
+There's only so many who try to make it harder so people cannot practice law, right?
+In the reason that these associations and these groups of workers are going to give you is
+to keep the standards high.
+But there's a very clear economic reasoning here that these workers, they also care about
+their wages.
+And so if they can increase the hustle, like how much effort you have to put in in order
+to become a lawyer, if you have to tighten the certification requirements, then you're
+going to have less workers and you're going to have higher wages for the people who stay,
+right?
+And so that's a clear reason why it makes economic sense for this group of workers to
+try to restrict access to the profession, right?
+So this decreases employment, increases wages, and we have this new equilibrium here, okay?
+And so this is what we see here.
+Okay, question three, suppose the government imposes a new payroll tax on employers, okay?
+So we know that this affects employers and we know that here in the labor market, the
+suppliers are the workers and the demanders are the firms.
+So we know for sure that this should be something that we represent as a shift in demand, right?
+Because it's on employers, on the firms.
+Now a new payroll tax means that for each worker that I hire, I have to pay a tax, I
+have to pay a fee.
+Do you think this is going to be a rightward shift in demand or a leftward shift in demand?
+Left perfect.
+For any given level of the wage, I want to hire less workers because now I have to pay
+a tax, right?
+So we see a leftward shift in demand.
+What happens to wages and employment relative to the previous equilibrium, both go down,
+right?
+We're at a lower level of wages and a lower level of employment, okay?
+So the introduction of this tax is very similar to the ones that we've seen in product markets.
+You're going to have a shift in demand and you're going to have lower wages and lower
+employment, okay?
+In the size of the tax is exactly how much a shift this to demand curves.
+Okay, I think this is the last one, okay?
+So we're heading towards the end and now we're going to talk about minimum wages.
+So like given this competitive benchmark, this competitive setup in the labor market,
+we can talk about the minimum wage.
+So let's draw demand and supply and try to follow the question.
+Now initially the market for home health aids is $1 above the minimum wage.
+So we can draw the minimum wage just like this dash line, right?
+And the question is telling us that the equilibrium, the market wage is $1, sorry, is $1 above
+it, okay?
+So we're here, it's $1 above the minimum wage.
+But now there is a change in the policy and the minimum wage is then increased by $2 per
+hour and so we're going to have the new minimum wage is going to be above the equilibrium,
+right?
+Because before it was $1 below, so now it's $1 above, okay?
+What happens in this labor market, right?
+Like how much is the quantity supplied in equilibrium?
+How much is the quantity demanded of labor in equilibrium?
+Like we are at this wage here.
+Is the market clearing like is supply and demand the same at this point?
+Can you help me?
+No, right?
+We see that like the demand at this point, at this wage is lower than the supply.
+So what gives firms are now willing to hire more than this amount of people, right?
+So the employment level is going to be given by this.
+But at this wage level, there would be people more than the people that are currently being
+hired that would be willing to work for their wage, but they can't.
+So there is rationing.
+So rationing is when, for that given level of the wage, workers would be willing to work,
+but they can't because there is not enough firms willing to hire them.
+And this is the first probably case in which you study, well, in economics, we call unemployment.
+Unemployment in economics is not about not having a job.
+Unemployment is when you would be willing to work for the given level, the wage that we
+have, but you cannot find a job.
+That's unemployment.
+That's the definition that we use, for example, in like the economic statistics.
+When you see like the unemployment rate is 5%, it's people who are searching for work
+would be willing to take up work for the current wage that is in the market, but they cannot,
+they simply cannot find a job because there is not enough employers wanting to hire them.
+And one potential explanation for why there is unemployment is that there is minimum wages
+that are generating a shortage of jobs or an excess supply of labor, okay?
+So this is what minimum wages do in the competitive benchmark, they create unemployment.
+Some terminology that you should know is like minimum wages that are below the market equilibrium,
+they are not binding.
+Why?
+Because they don't change anything.
+Like a minimum wage below the market equilibrium doesn't alter the equilibrium wage and employment
+level.
+But a minimum wage above the market equilibrium is binding, right?
+So it basically bites, right?
+It creates something that is different from the equilibrium and it creates this shortage
+of jobs or excess supply of labor.
+Now the key question here is whether this is a prediction that actually panned out in
+the data, right?
+And it just so happens that in the 90s there was a Berkeley professor who won the Nobel
+Prize for work related to this, who looked at the theory and thought, okay, let me put
+this theory to the test and see if like increasing minimum wages actually reduces employment,
+right?
+Because this is a prediction from the theory.
+That like if I increase the minimum wage, I go from the equilibrium level, which is here,
+and I go to the left, right?
+The actual employment level goes down or unemployment goes up when I increase the minimum wage.
+So he thought of comparing two states, right?
+One next to the other, looking at fast food restaurant workers and seeing if like when
+one of the states increase the minimum wage and the other didn't, if the place that had
+the minimum wage increasing actually saw an increase in unemployment or a decrease in
+employment, right?
+And it turns out that in that paper he doesn't find that increasing the minimum wage actually
+decreases employment, okay?
+So this prediction of this model here at least in his setting and like using his analysis
+doesn't seem to hold.
+And now we have basically like 30 years of literature kind of documenting that employment
+effects are like either small or non-existent.
+There's like some discussion.
+There's like a lot of debate on this as you can imagine, but like most of the literature
+kind of agrees that like employment effects are like pretty small, okay?
+So we don't see the minimum wage is increasing really reduces employment damage.
+What we do see from the literature is another like sort of compensation mechanism that we
+see a lot of pass through to consumers.
+So like if you raise the minimum wage for restaurant workers, the price of hamburgers
+goes up.
+This is something that is like pretty well documented across settings.
+But it's kind of something that goes against the prediction of this model, right?
+And it kind of makes this question like, okay, maybe some of the assumptions they were making
+for these labor markets don't seem to hold.
+Maybe firms have market power and so we shouldn't be modeling this as perfect competition, right?
+So yeah, like I think it's important like as you're like reading and learning about
+these basic models to see if like those basic assumptions that we made and seeing natural
+in certain markets, consider to follow and continue to work in other settings that we're
+trying to apply this for, apply this to, okay?
+So this is kind of what I wanted to like talk about and like the questions that I wanted
+to talk about.
+We have like four minutes.
+So like if you guys have any questions, I can definitely like stay and stick around
+and answer your questions.
+Was everything clear?
+Like did you have anything that like I was, I went too fast over?
+I don't have any questions.
+Thank you.
+Okay.
+Perfect.
+Then I think we can cut it short.
+Thank you guys for coming.
+Thank you for keeping me company.
+And I hope to see you guys next week as well.
+Okay.
+See you next week.
+See you.
+Thank you.
