@@ -177,6 +177,57 @@
     };
     if (tick()) setInterval(tick, 30000);
 
+    // Today strip from the planned schedule
+    var strip = $("today-strip");
+    if (strip && window.SCHEDULE && window.SCHEDULE.length) {
+      var NYR = window.SCHEDULE_NY || ["", ""];
+      var offOf = function (iso) { var m = /([+-])(\d\d):(\d\d)$/.exec(iso); return m ? (m[1] === "-" ? -1 : 1) * (+m[2] * 60 + +m[3]) : 0; };
+      var keyOf = function (ms) { return new Date(ms).toISOString().slice(0, 10); };
+      var dOff = function (k) { return k >= NYR[0] && k <= NYR[1] ? -300 : -480; };
+      var clk = function (ms, off) {
+        var d = new Date(ms + off * 6e4), hr = d.getUTCHours(), mi = d.getUTCMinutes();
+        return (hr % 12 || 12) + (mi ? ":" + (mi < 10 ? "0" : "") + mi : "") + (hr < 12 ? " AM" : " PM") + " " + (off === -300 ? "ET" : "PT");
+      };
+      var drawStrip = function () {
+        var n = Date.now(), base = n - 4 * 36e5;
+        var key = dOff(keyOf(base - 300 * 6e4)) === -300 ? keyOf(base - 300 * 6e4) : keyOf(base - 480 * 6e4);
+        var m0 = Date.parse(key + "T00:00:00Z") - dOff(key) * 6e4, ws = m0 + 7 * 36e5, we = m0 + 25 * 36e5;
+        var evs = window.SCHEDULE.map(function (x) {
+          return { t: x.title, c: x.cat, s: Date.parse(x.start), e: Date.parse(x.end), off: offOf(x.start), offE: offOf(x.end), all: x.allDay, k: x.start.slice(0, 10) };
+        });
+        var timed = evs.filter(function (x) { return !x.all && x.e > x.s && x.e > ws && x.s < we; }).sort(function (a, b) { return a.s - b.s; });
+        if (!timed.length) { strip.hidden = true; return; }
+        var pct = function (t) { return Math.max(0, Math.min(100, (t - ws) / (we - ws) * 100)); };
+        var segs = timed.map(function (x) {
+          var a = pct(x.s), b = pct(x.e);
+          return '<span class="ts-seg c-' + esc(x.c) + '" style="left:' + a + "%;width:" + (b - a) + '%" title="' + esc(x.t) + '"></span>';
+        }).join("");
+        var nowMark = n >= ws && n < we ? '<span class="ts-now" style="left:' + pct(n) + '%"></span>' : "";
+        var ticks = [7, 13, 19, 25].map(function (h) {
+          var hh = h % 24;
+          return '<span style="left:' + ((h - 7) / 18 * 100) + '%">' + (hh % 12 || 12) + (hh < 12 ? " AM" : " PM") + "</span>";
+        }).join("");
+        var cur = timed.filter(function (x) { return x.s <= n && x.e > n; })[0];
+        var nxt = timed.filter(function (x) { return x.s > n; })[0];
+        var dues = evs.filter(function (x) { return (x.all || x.s === x.e) && x.k === key; });
+        var line = function (label, x, txt) {
+          return '<span><span class="ts-k">' + label + '</span><span class="ts-dot c-' + esc(x.c) + '"></span><b>' + esc(x.t) + "</b> " + esc(txt) + "</span>";
+        };
+        var d0 = new Date(key + "T12:00:00Z");
+        strip.innerHTML = '<div class="next-head"><h3>Today\'s plan</h3><span class="ts-link">' +
+          esc(d0.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" })) + ", " + (dOff(key) === -300 ? "ET" : "PT") + " &middot; Full calendar</span></div>" +
+          '<div class="ts-track">' + segs + nowMark + '</div><div class="ts-ticks" aria-hidden="true">' + ticks + "</div>" +
+          '<div class="ts-lines">' +
+          (cur ? line("Now", cur, "until " + clk(cur.e, cur.offE)) : "") +
+          (nxt ? line("Next", nxt, "at " + clk(nxt.s, nxt.off)) : "") +
+          dues.map(function (x) { return line(x.c === "deadline" ? "Due" : "Also", x, x.all ? "" : "at " + clk(x.s, x.off)); }).join("") +
+          "</div>";
+        strip.hidden = false;
+      };
+      drawStrip();
+      setInterval(drawStrip, 60000);
+    }
+
     // Next three due
     var next = upcoming(ASSIGN).slice(0, 3);
     $("next-due").innerHTML = next.length

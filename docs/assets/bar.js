@@ -35,7 +35,7 @@
 
   var links = [
     ["Home", ""], ["Classes", "#classes"], ["Banking", "#banking"],
-    ["Assignments", "assignments.html"], ["Upcoming", "upcoming.html"], ["Links", "links.html"]
+    ["Assignments", "assignments.html"], ["Upcoming", "upcoming.html"], ["Calendar", "calendar.html"], ["Links", "links.html"]
   ];
 
   function mount() {
