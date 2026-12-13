@@ -8,7 +8,7 @@
   var START_H = 7, END_H = 25; // 7 AM to 1 AM
   var CATS = [
     ["class", "Class / exam"], ["study", "Study"], ["life", "Life"], ["sleep", "Sleep"], ["transfer", "Transfer"],
-    ["outreach", "Outreach"], ["project", "Projects"], ["fun", "Fun"], ["travel", "Travel"], ["deadline", "Deadline"]
+    ["outreach", "Outreach"], ["project", "Projects"], ["fitness", "Gym and runs"], ["fun", "Fun"], ["travel", "Travel"], ["deadline", "Deadline"]
   ];
   var CATNAME = {};
   CATS.forEach(function (c) { CATNAME[c[0]] = c[1]; });
@@ -119,14 +119,61 @@
     return { segs: out, ws: ws, we: we };
   }
 
+  // Check-off state lives in the private daily record (window.DL, localStorage only)
+  var DLX = window.DL;
+  function stateOf(i) {
+    if (!DLX) return { s: "", n: "" };
+    var ref = DLX.blockIdOf(i);
+    return ref ? DLX.blockState(ref.day, ref.id) : { s: "", n: "" };
+  }
+  function setState(i, st, note) {
+    var ref = DLX && DLX.blockIdOf(i);
+    if (ref) DLX.setBlock(ref.day, ref.id, st, note);
+  }
+  var CK = { "": "Not checked", done: "Done", skipped: "Skipped" };
+
   function block(s, ws) {
     var e = s.ev, hrs = 36e5;
     var top = (s.a - ws) / hrs, h = (s.b - s.a) / hrs;
     var mins = (s.b - s.a) / 6e4;
-    var cls = "ev c-" + e.cat + (mins < 40 ? " ev-short" : "") + (mins < 22 ? " ev-tiny" : "") + (s.clipTop ? " clip-top" : "") + (s.clipBot ? " clip-bot" : "");
+    var st = stateOf(e.i).s;
+    var cls = "ev c-" + e.cat + (mins < 40 ? " ev-short" : "") + (mins < 22 ? " ev-tiny" : "") + (s.clipTop ? " clip-top" : "") + (s.clipBot ? " clip-bot" : "") +
+      (st ? " is-" + st : "");
     var w = 100 / s.lanes;
-    return '<button type="button" class="' + cls + '" data-i="' + e.i + '" style="top:calc(' + top + ' * var(--hh));height:calc(' + h + ' * var(--hh) - 2px);left:' + (s.lane * w) + "%;width:calc(" + w + '% - 3px)">' +
-      '<span class="ev-t">' + esc(e.title) + '</span><span class="ev-time">' + esc(range(e)) + "</span></button>";
+    var pos = "top:calc(" + top + " * var(--hh));";
+    var ck = DLX && !s.clipTop ? '<button type="button" class="ev-ck' + (st ? " is-" + st : "") + (mins < 22 ? " ev-ck-tiny" : "") + '" data-ck="' + e.i + '" style="' + pos +
+      "left:calc(" + ((s.lane + 1) * w) + '% - 27px)" aria-label="' + esc(e.title) + ": " + CK[st] + '. Tap to change." title="' + CK[st] + '">' +
+      (st === "done" ? "&#10003;" : st === "skipped" ? "&#8211;" : "") + "</button>" : "";
+    return '<button type="button" class="' + cls + '" data-i="' + e.i + '" style="' + pos + "height:calc(" + h + ' * var(--hh) - 2px);left:' + (s.lane * w) + "%;width:calc(" + w + '% - 3px)">' +
+      '<span class="ev-t">' + esc(e.title) + '</span><span class="ev-time">' + esc(range(e)) + "</span></button>" + ck;
+  }
+
+  function reviewKey() {
+    if (state.view === "day") return state.anchor;
+    var t = todayKey();
+    return t >= FIRST && t <= LAST ? t : state.anchor;
+  }
+  function reviewPanel() {
+    if (!DLX) return "";
+    var k = reviewKey(), pr = DLX.dayProgress(k), r = DLX.day(k);
+    var open = DLX.blocksFor(k).filter(function (b) { return !b.sleep && (r.b[b.id] || {}).s !== "done"; });
+    var streaks = DLX.STREAK_TYPES.map(function (t) {
+      var n = DLX.streak(t[0]);
+      return '<li><b>' + n + "</b><span>" + esc(t[1]) + "</span></li>";
+    }).join("");
+    return '<section class="tk-card cal-review" aria-labelledby="rv-h"><div class="tk-head"><h2 id="rv-h" class="tk-h2">Daily review, ' + esc(keyLabel(k, true)) + "</h2>" +
+      '<a class="tk-link" href="goals.html">Goals</a></div>' +
+      '<div class="rv-bar"><i style="width:' + pr.pct + '%"></i></div>' +
+      '<p class="rv-sum"><b>' + pr.pct + " percent done.</b> " + pr.done + " of " + pr.planned + " planned blocks done" + (pr.skipped ? ", " + pr.skipped + " skipped" : "") + ". Tap the small box on any block to check it off.</p>" +
+      (open.length ? '<details class="rv-open"><summary>Not done yet (' + open.length + ")</summary><ul>" + open.map(function (b) {
+        var st = (r.b[b.id] || {}).s;
+        return '<li><button type="button" class="rv-ck' + (st ? " is-" + st : "") + '" data-ck="' + b.i + '" aria-label="Check off ' + esc(b.title) + '">' + (st === "skipped" ? "&#8211;" : "") + "</button>" + esc(b.title) + (st === "skipped" ? ' <span class="tk-muted">skipped</span>' : "") + "</li>";
+      }).join("") + "</ul></details>" : "") +
+      '<div class="rv-fields" data-rv="' + k + '">' +
+      '<label class="tk-field"><span>Wins</span><input type="text" data-f="wins" value="' + esc(r.rv.wins || "") + '" placeholder="What went well"></label>' +
+      '<label class="tk-field"><span>Misses</span><input type="text" data-f="misses" value="' + esc(r.rv.misses || "") + '" placeholder="What slipped, and why"></label>' +
+      '<label class="tk-field"><span>One line for tomorrow</span><input type="text" data-f="tomorrow" value="' + esc(r.rv.tomorrow || "") + '" placeholder="The one thing that matters most"></label></div>' +
+      '<h3 class="tk-h3">Streaks (days in a row)</h3><ul class="tk-streaks">' + streaks + "</ul></section>";
   }
 
   function render() {
@@ -168,6 +215,7 @@
       '<div class="cal-head">' + head + "</div>" +
       '<div class="cal-allrow">' + allday + "</div>" +
       '<div class="cal-body" id="cal-body"><div class="cal-gutter">' + hours + "</div>" + cols + "</div></div>" +
+      reviewPanel() +
       '<p class="cal-foot">Each block shows its own time zone. Columns from Dec 18 to Jan 17 run on New York time (ET), the rest on Pacific time (PT). Swipe or use the arrows to move.</p>';
     if (firstPaint) {
       firstPaint = false;
@@ -194,12 +242,51 @@
       '<p class="dlg-when">' + esc(longRange(e)) + "</p>" +
       (e.note ? '<p class="dlg-note">' + esc(e.note) + "</p>" : "") +
       (e.url ? '<p><a class="pill" href="' + esc(e.url) + '" target="_blank" rel="noopener">Open link</a></p>' : "") +
+      (DLX && !e.allDay && e.s !== e.e ? (function () {
+        var st = stateOf(i);
+        return '<div class="dlg-ck" role="group" aria-label="Status">' + ["done", "skipped", ""].map(function (v) {
+          return '<button type="button" class="cbtn" data-st="' + v + '" aria-pressed="' + (st.s === v) + '">' + (v === "" ? "Clear" : CK[v]) + "</button>";
+        }).join("") + "</div>" +
+          '<label class="tk-field dlg-noteinp"><span>Note (optional)</span><input type="text" maxlength="140" data-note="' + i + '" value="' + esc(st.n || "") + '"></label>';
+      })() : "") +
       '<button class="cbtn dlg-x" value="close" aria-label="Close">Close</button></form>';
+    dlg.setAttribute("data-open-i", i);
     if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
   }
-  dlg.addEventListener("click", function (ev) { if (ev.target === dlg) dlg.close(); });
+  dlg.addEventListener("click", function (ev) {
+    if (ev.target === dlg) { dlg.close(); return; }
+    var b = ev.target.closest("[data-st]");
+    if (b) {
+      var i = +dlg.getAttribute("data-open-i");
+      setState(i, b.getAttribute("data-st"));
+      dlg.querySelectorAll("[data-st]").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+      render();
+    }
+  });
+  dlg.addEventListener("input", function (ev) {
+    var t = ev.target;
+    if (t.hasAttribute("data-note")) setState(+t.getAttribute("data-note"), undefined, t.value);
+  });
+  dlg.addEventListener("close", function () { render(); });
+  app.addEventListener("input", function (ev) {
+    var t = ev.target, wrap = t.closest("[data-rv]");
+    if (!wrap || !DLX) return;
+    var k = wrap.getAttribute("data-rv"), r = DLX.day(k);
+    r.rv[t.getAttribute("data-f")] = t.value;
+    DLX.saveDay(k, r);
+  });
 
   app.addEventListener("click", function (ev) {
+    var c = ev.target.closest("[data-ck]");
+    if (c) {
+      var ci = +c.getAttribute("data-ck"), cur = stateOf(ci).s;
+      setState(ci, cur === "" ? "done" : cur === "done" ? "skipped" : "");
+      var y = window.scrollY, openRv = app.querySelector(".rv-open[open]");
+      render();
+      if (openRv) { var o = app.querySelector(".rv-open"); if (o) o.open = true; }
+      window.scrollTo(0, y);
+      return;
+    }
     var t = ev.target.closest("[data-go],[data-view],[data-i],[data-day]");
     if (!t) return;
     if (t.hasAttribute("data-go")) { var g = t.getAttribute("data-go"); go(g === "today" ? g : +g); }
@@ -221,7 +308,7 @@
     if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) go(dx < 0 ? 1 : -1);
   }, { passive: true });
   document.addEventListener("keydown", function (ev) {
-    if (dlg.open || /input|textarea/i.test(ev.target.tagName)) return;
+    if (dlg.open || /input|textarea|select/i.test(ev.target.tagName)) return;
     if (ev.key === "ArrowLeft") go(-1);
     else if (ev.key === "ArrowRight") go(1);
   });

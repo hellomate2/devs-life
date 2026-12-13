@@ -23,6 +23,39 @@
     });
   });
 
+  // every answer you pick or type is saved in this browser and comes back when you return
+  var radios = Array.prototype.slice.call(document.querySelectorAll("input[type=radio]"));
+  var groups = {};
+  radios.forEach(function (r, i) {
+    var g = r.closest("ol") || r.parentNode; var gi = Array.prototype.indexOf.call(document.querySelectorAll("ol"), g);
+    var k = "e2f-" + page + "-pick-" + (gi >= 0 ? gi : "x" + i);
+    (groups[k] = groups[k] || []).push(r);
+  });
+  Object.keys(groups).forEach(function (k) {
+    var list = groups[k], v = store(k);
+    if (v !== null && v !== "" && list[+v]) { list[+v].checked = true; list[+v].dispatchEvent(new Event("change")); }
+    list.forEach(function (r, i) { r.addEventListener("change", function () { if (r.checked) { store(k, String(i)); stamp(); } }); });
+  });
+  function stamp() { store("e2f-" + page + "-saved", new Date().toISOString()); note(); }
+  var boxes = document.querySelectorAll("textarea, input[type=radio]");
+  if (boxes.length) {
+    var bar = document.createElement("div"); bar.className = "save-bar";
+    bar.innerHTML = '<span class="save-note"></span> <button type="button" class="btn save-clear">Clear my answers on this page</button>';
+    var host = document.querySelector("main") || document.body; host.insertBefore(bar, host.firstChild);
+    bar.querySelector(".save-clear").addEventListener("click", function () {
+      if (!confirm("Erase every answer you saved on this page?")) return;
+      try { Object.keys(localStorage).forEach(function (k) { if (k.indexOf("e2f-" + page + "-") === 0) localStorage.removeItem(k); }); } catch (e) {}
+      location.reload();
+    });
+    document.querySelectorAll(".q textarea").forEach(function (t) { t.addEventListener("input", stamp); });
+    note();
+  }
+  function note() {
+    var n = document.querySelector(".save-note"); if (!n) return;
+    var t = store("e2f-" + page + "-saved");
+    n.textContent = t ? "Your answers save automatically on this device. Last saved " + new Date(t).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + "." : "Your answers save automatically on this device.";
+  }
+
   // answer boxes keep what you typed
   document.querySelectorAll(".q textarea").forEach(function (t, i) {
     var k = "e2f-" + page + "-" + i; var v = store(k); if (v) t.value = v;
