@@ -145,20 +145,28 @@
       (mode === "list" && relTxt ? '<span class="urel">' + esc(relTxt) + "</span>" : "") + "</li>";
   }
 
-  /* ---------- Home ---------- */
+  /* ---------- Home (dashboard widgets) ---------- */
   if (PAGE === "home") {
+    setNav("top");
     var now = new Date();
     var h = now.getHours();
     $("greet").textContent = h < 5 ? "Up late" : h < 12 ? "Morning" : h < 18 ? "Afternoon" : "Evening";
     $("today").textContent = now.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
+    var show = function (id, on) { var el = $(id); if (el) el.hidden = !on; };
+    var stamp = function (s) {
+      if (!s) return "";
+      var d = new Date(String(s).replace(" ", "T"));
+      return isNaN(d) ? s : d.toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+    };
 
     // Exam countdowns
     var clocks = $("clocks");
     var pad = function (n) { return n < 10 ? "0" + n : "" + n; };
     var tick = function () {
       var t = Date.now();
-      var live = (window.EXAMS || []).filter(function (e) { return Date.parse(e.when) > t; });
-      clocks.hidden = !live.length;
+      var live = (window.EXAMS || []).filter(function (e) { return Date.parse(e.when) > t; })
+        .sort(function (a, b) { return Date.parse(a.when) - Date.parse(b.when); });
+      show("w-count", live.length > 0);
       clocks.innerHTML = live.map(function (e) {
         var ms = Date.parse(e.when) - t;
         var d = Math.floor(ms / 864e5), hr = Math.floor(ms / 36e5) % 24, mi = Math.floor(ms / 6e4) % 60;
@@ -177,7 +185,7 @@
     };
     if (tick()) setInterval(tick, 30000);
 
-    // Today strip from the planned schedule
+    // Today: mini timeline from the planned schedule
     var strip = $("today-strip");
     if (strip && window.SCHEDULE && window.SCHEDULE.length) {
       var NYR = window.SCHEDULE_NY || ["", ""];
@@ -186,7 +194,7 @@
       var dOff = function (k) { return k >= NYR[0] && k <= NYR[1] ? -300 : -480; };
       var clk = function (ms, off) {
         var d = new Date(ms + off * 6e4), hr = d.getUTCHours(), mi = d.getUTCMinutes();
-        return (hr % 12 || 12) + (mi ? ":" + (mi < 10 ? "0" : "") + mi : "") + (hr < 12 ? " AM" : " PM") + " " + (off === -300 ? "ET" : "PT");
+        return (hr % 12 || 12) + (mi ? ":" + (mi < 10 ? "0" : "") + mi : "") + (hr < 12 ? " AM" : " PM");
       };
       var drawStrip = function () {
         var n = Date.now(), base = n - 4 * 36e5;
@@ -196,55 +204,103 @@
           return { t: x.title, c: x.cat, s: Date.parse(x.start), e: Date.parse(x.end), off: offOf(x.start), offE: offOf(x.end), all: x.allDay, k: x.start.slice(0, 10) };
         });
         var timed = evs.filter(function (x) { return !x.all && x.e > x.s && x.e > ws && x.s < we; }).sort(function (a, b) { return a.s - b.s; });
-        if (!timed.length) { strip.hidden = true; return; }
+        if (!timed.length) { show("w-today", false); return; }
         var pct = function (t) { return Math.max(0, Math.min(100, (t - ws) / (we - ws) * 100)); };
         var segs = timed.map(function (x) {
           var a = pct(x.s), b = pct(x.e);
           return '<span class="ts-seg c-' + esc(x.c) + '" style="left:' + a + "%;width:" + (b - a) + '%" title="' + esc(x.t) + '"></span>';
         }).join("");
         var nowMark = n >= ws && n < we ? '<span class="ts-now" style="left:' + pct(n) + '%"></span>' : "";
-        var ticks = [7, 13, 19, 25].map(function (h) {
-          var hh = h % 24;
-          return '<span style="left:' + ((h - 7) / 18 * 100) + '%">' + (hh % 12 || 12) + (hh < 12 ? " AM" : " PM") + "</span>";
+        var ticks = [7, 13, 19, 25].map(function (hh) {
+          var h2 = hh % 24;
+          return '<span style="left:' + ((hh - 7) / 18 * 100) + '%">' + (h2 % 12 || 12) + (h2 < 12 ? " AM" : " PM") + "</span>";
         }).join("");
-        var cur = timed.filter(function (x) { return x.s <= n && x.e > n; })[0];
-        var nxt = timed.filter(function (x) { return x.s > n; })[0];
+        var list = timed.filter(function (x) { return x.c !== "sleep"; });
+        var past = list.filter(function (x) { return x.e <= n; });
+        var ahead = list.filter(function (x) { return x.e > n; });
+        var shown = ahead.slice(0, 8);
         var dues = evs.filter(function (x) { return (x.all || x.s === x.e) && x.k === key; });
-        var line = function (label, x, txt) {
-          return '<span><span class="ts-k">' + label + '</span><span class="ts-dot c-' + esc(x.c) + '"></span><b>' + esc(x.t) + "</b> " + esc(txt) + "</span>";
-        };
         var d0 = new Date(key + "T12:00:00Z");
-        strip.innerHTML = '<div class="next-head"><h3>Today\'s plan</h3><span class="ts-link">' +
-          esc(d0.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" })) + ", " + (dOff(key) === -300 ? "ET" : "PT") + " &middot; Full calendar</span></div>" +
-          '<div class="ts-track">' + segs + nowMark + '</div><div class="ts-ticks" aria-hidden="true">' + ticks + "</div>" +
-          '<div class="ts-lines">' +
-          (cur ? line("Now", cur, "until " + clk(cur.e, cur.offE)) : "") +
-          (nxt ? line("Next", nxt, "at " + clk(nxt.s, nxt.off)) : "") +
-          dues.map(function (x) { return line(x.c === "deadline" ? "Due" : "Also", x, x.all ? "" : "at " + clk(x.s, x.off)); }).join("") +
-          "</div>";
-        strip.hidden = false;
+        var item = function (x) {
+          var cls = x.s <= n && x.e > n ? " is-now" : x.e <= n ? " is-past" : "";
+          return '<li class="tl-i c-' + esc(x.c) + cls + '"><span class="tl-t">' + esc(clk(x.s, x.off)) + '</span><span class="tl-x">' + esc(x.t) + "</span></li>";
+        };
+        strip.innerHTML =
+          '<p class="ts-day">' + esc(d0.toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric", timeZone: "UTC" })) +
+          " <span>" + (dOff(key) === -300 ? "Eastern" : "Pacific") + " time</span></p>" +
+          '<a class="ts-track" href="calendar.html#' + key + '" aria-label="Open today in the calendar">' + segs + nowMark + "</a>" +
+          '<div class="ts-ticks" aria-hidden="true">' + ticks + "</div>" +
+          (dues.length ? '<ul class="ts-dues">' + dues.map(function (x) {
+            return '<li class="c-' + esc(x.c) + '"><span class="ts-dot"></span>' + (x.c === "deadline" ? "Due: " : "") + esc(x.t) + (x.all ? "" : ", " + esc(clk(x.s, x.off))) + "</li>";
+          }).join("") + "</ul>" : "") +
+          (shown.length ? '<ol class="tl">' + shown.map(item).join("") + "</ol>" : '<p class="w-empty">Nothing else planned today.</p>') +
+          (past.length || ahead.length > shown.length ? '<p class="tl-more">' +
+            [past.length ? past.length + " earlier" : "", ahead.length > shown.length ? (ahead.length - shown.length) + " more later" : ""].filter(Boolean).join(", ") +
+            ' &middot; <a href="calendar.html#' + key + '">Full day</a></p>' : "");
+        show("w-today", true);
       };
       drawStrip();
       setInterval(drawStrip, 60000);
     }
 
-    // Next three due
-    var next = upcoming(ASSIGN).slice(0, 3);
-    $("next-due").innerHTML = next.length
-      ? '<div class="next-head"><h3>Due next</h3><a href="assignments.html">All assignments</a></div><ul class="alist">' + next.map(function (a) { return row(a, true); }).join("") + "</ul>"
-      : '<div class="next-head"><h3>Due next</h3><a href="assignments.html">All assignments</a></div><p class="empty">Nothing due on bCourses right now.</p>';
+    var items = upItems();
+    var KIND_CAT = { exam: "deadline", assignment: "deadline", project: "deadline", quiz: "deadline", form: "deadline", travel: "travel", reply: "outreach", admin: "life", personal: "fun", event: "study" };
+    var rowOf = function (i, k, extra) {
+      var inner = '<span class="r-k">' + k + '</span><span class="r-t">' + esc(i.title) + (i.url ? OUT : "") + "</span>" +
+        (i.s !== null && i.s > NOW ? '<span class="r-x">' + esc(rel(i.s)) + "</span>" : "<span></span>") +
+        '<span class="r-m">' + esc(i.area) + (extra ? " &middot; " + extra : "") + "</span>";
+      return "<li>" + (i.url ? '<a class="r' + (i.warn ? " is-warn" : "") + '" href="' + esc(i.url) + '" target="_blank" rel="noopener">' + inner + "</a>"
+        : '<div class="r' + (i.warn ? " is-warn" : "") + '">' + inner + "</div>") + "</li>";
+    };
 
-    // Next 7 days from the upcoming list
+    // Next deadlines
+    var dueList = items.filter(function (i) { return i.section === "due" && i.s !== null; }).slice(0, 6);
+    $("next-due").innerHTML = dueList.length
+      ? '<ul class="rows">' + dueList.map(function (i) {
+          return rowOf(i, esc(i.s < NOW ? "Now" : fmtDay.format(new Date(i.s)).replace(/^\w+, /, "")), esc(timeLabel(i)));
+        }).join("") + "</ul>"
+      : '<p class="w-empty">Nothing due right now.</p>';
+
+    // This week: a 7-day strip, then the items in it
     var weekEl = $("week");
-    if (weekEl) {
-      var wk = upItems().filter(function (i) { return i.s !== null && i.s < NOW + 7 * 864e5; }).slice(0, 10);
-      weekEl.innerHTML = '<div class="next-head"><h3>Next 7 days</h3><a href="upcoming.html">Full schedule</a></div>' +
-        (wk.length ? '<ul class="wk">' + wk.map(function (i) {
-          var d = i.s < NOW ? "Now" : fmtDay.format(new Date(i.s));
-          return '<li class="wk-i' + (i.warn ? " is-warn" : "") + '"><span class="wk-d">' + esc(d) + '</span><span class="wk-t">' + esc(i.allDay ? "All day" : timeLabel(i)) + "</span>" +
-            '<span class="wk-x"><span class="ua">' + esc(i.area) + "</span> " + esc(i.title) + "</span></li>";
-        }).join("") + "</ul>" : '<p class="empty">Nothing in the next week.</p>');
+    var tKey = fmtKey.format(new Date(NOW));
+    var DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+    var cells = [];
+    for (var di = 0; di < 7; di++) {
+      var dd = new Date(Date.parse(tKey + "T12:00:00Z") + di * 864e5);
+      cells.push({ key: dd.toISOString().slice(0, 10), dow: DOW[dd.getUTCDay()], n: dd.getUTCDate(), items: [] });
     }
+    var wk = items.filter(function (i) { return i.s !== null && i.s < NOW + 7 * 864e5; });
+    wk.forEach(function (i) {
+      var k = i.s < NOW ? tKey : fmtKey.format(new Date(i.s));
+      cells.forEach(function (c) { if (c.key === k) c.items.push(i); });
+    });
+    weekEl.innerHTML = '<div class="wstrip">' + cells.map(function (c, ix) {
+      var tip = c.items.map(function (i) { return i.title; }).join("; ");
+      return '<a class="wd' + (ix === 0 ? " is-today" : "") + '" href="calendar.html#' + c.key + '"' + (tip ? ' title="' + esc(tip) + '"' : "") + ">" +
+        '<span class="wd-d">' + (ix === 0 ? "Today" : c.dow) + '</span><span class="wd-n">' + c.n + "</span>" +
+        '<span class="wd-dots">' + c.items.slice(0, 4).map(function (i) { return '<i class="c-' + (KIND_CAT[i.kind] || "study") + '"></i>'; }).join("") + "</span></a>";
+    }).join("") + "</div>" +
+      (wk.length ? '<ul class="wk">' + wk.slice(0, 10).map(function (i) {
+        var d = i.s < NOW ? "Now" : fmtDay.format(new Date(i.s));
+        return '<li class="wk-i' + (i.warn ? " is-warn" : "") + '"><span class="wk-d">' + esc(d) + '</span><span class="wk-t">' + esc(i.allDay ? "All day" : timeLabel(i)) + "</span>" +
+          '<span class="wk-x"><span class="ua">' + esc(i.area) + "</span> " + esc(i.title) + "</span></li>";
+      }).join("") + "</ul>" : '<p class="w-empty">Nothing in the next week.</p>');
+
+    // Travel and replies
+    var of = function (s) { return items.filter(function (i) { return i.section === s; }); };
+    var travel = of("travel");
+    show("w-travel", travel.length > 0);
+    $("travel-body").innerHTML = '<ul class="rows">' + travel.map(function (i) {
+      return '<li><div class="r r-fl"><span class="r-t">' + esc(i.title) + "</span>" +
+        (i.s > NOW ? '<span class="r-x">' + esc(rel(i.s)) + "</span>" : "") +
+        (i.flight ? flightLines(i) : '<span class="r-m">' + esc(i.s === null ? "No date" : fmtDay.format(new Date(i.s)) + ", " + timeLabel(i)) + "</span>") + "</div></li>";
+    }).join("") + "</ul>";
+    var replies = of("reply");
+    show("w-replies", replies.length > 0);
+    $("replies-body").innerHTML = '<ul class="rows">' + replies.map(function (i) {
+      return rowOf(i, i.s === null ? "Open" : esc(fmtDay.format(new Date(i.s)).replace(/^\w+, /, "")), i.note ? esc(i.note) : "");
+    }).join("") + "</ul>";
 
     // Key dates
     var kd = (window.KEY_DATES || []).map(function (k) {
@@ -267,40 +323,38 @@
         (actions ? '<span class="kd-act">' + actions + "</span>" : "") + "</li>";
     }).join("") : '<li class="empty">No key dates left this term.</li>';
 
-    // Site cards
-    var card = function (s) {
+    // Classes and banking
+    var site = function (s) {
       var base = s.repo + "/";
-      var links = s.links && s.links.length
-        ? '<ul class="jump">' + s.links.map(function (l) { return '<li><a href="' + esc(base + l.path) + '">' + esc(l.label) + "</a></li>"; }).join("") + "</ul>"
-        : "";
-      return '<article class="card' + (s.tag ? " lead" : "") + '"><div class="card-top">' +
-        (s.tag ? '<span class="tag">' + esc(s.tag) + "</span>" : "") +
-        '<h4><a class="main" href="' + esc(base) + '">' + esc(s.title) + ARROW + "</a></h4>" +
-        '<p class="blurb">' + esc(s.blurb) + "</p></div>" + links + "</article>";
+      return '<div class="site"><div class="site-h"><a href="' + esc(base) + '">' + esc(s.title) + ARROW + "</a>" +
+        (s.tag ? '<span class="site-tag">' + esc(s.tag) + "</span>" : "") + "</div>" +
+        '<p class="site-b">' + esc(s.blurb) + "</p>" +
+        (s.links && s.links.length ? '<ul class="jump">' + s.links.map(function (l) { return '<li><a href="' + esc(base + l.path) + '">' + esc(l.label) + "</a></li>"; }).join("") + "</ul>" : "") +
+        "</div>";
     };
     ["classes", "banking"].forEach(function (sec) {
-      var groups = [], byGroup = {};
-      SITES.filter(function (s) { return s.section === sec && has(s.repo); }).forEach(function (s) {
-        if (!byGroup[s.group]) { byGroup[s.group] = []; groups.push(s.group); }
-        byGroup[s.group].push(s);
-      });
-      $(sec + "-body").innerHTML = groups.map(function (g) {
-        var list = byGroup[g];
-        var cls = list.length === 1 ? " solo" : list.length === 2 && !list.some(function (s) { return s.tag; }) ? " pair" : "";
-        return '<div class="group">' + (g ? "<h3>" + esc(g) + "</h3>" : "") +
-          '<div class="grid' + cls + '">' + list.map(card).join("") + "</div></div>";
-      }).join("");
+      var list = SITES.filter(function (s) { return s.section === sec && has(s.repo); });
+      $(sec + "-body").innerHTML = list.length ? list.map(site).join("") : '<p class="w-empty">No sites yet.</p>';
     });
 
-    var targets = ["top", "classes", "banking"].map(function (id) { return $(id); });
-    var mark = function () {
-      var y = window.scrollY + window.innerHeight * 0.35, cur = "top";
-      targets.forEach(function (el) { if (el.offsetTop <= y) cur = el.id; });
-      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) cur = "banking";
-      setNav(cur);
-    };
-    window.addEventListener("scroll", mark, { passive: true });
-    mark();
+    // Quick links
+    var QUICK = [
+      ["bCourses", "https://bcourses.berkeley.edu"], ["Gmail", "https://mail.google.com"],
+      ["bMail", "https://mail.google.com/a/berkeley.edu"], ["CalCentral", "https://calcentral.berkeley.edu"],
+      ["Gradescope", "https://www.gradescope.com"], ["GoatCounter", "https://devstudy.goatcounter.com"]
+    ];
+    $("qlinks").innerHTML = QUICK.map(function (q) {
+      return '<li><a href="' + q[1] + '" target="_blank" rel="noopener">' + q[0] + OUT + "</a></li>";
+    }).join("");
+
+    // Last synced
+    $("synced-list").innerHTML = [
+      ["Assignments", window.SYNCED, "bCourses"],
+      ["Upcoming", window.UPCOMING_STAMP, "bCourses and email"],
+      ["Calendar plan", window.SCHEDULE_STAMP, "Google Calendar"]
+    ].filter(function (x) { return x[1]; }).map(function (x) {
+      return "<li><b>" + x[0] + "</b> " + esc(stamp(x[1])) + ", from " + x[2] + "</li>";
+    }).join("") || "<li>No sync stamps found.</li>";
   } else {
     setNav(PAGE);
   }
