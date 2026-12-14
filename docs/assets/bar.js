@@ -14,9 +14,9 @@
 
   // Same three presets as the hub pages; the choice is shared through localStorage on this origin.
   var THEMES = {
-    night: ["#11151c", "#e1e6ee", "#848ea0", "#86b3f7", "#262d39", "rgba(225,230,238,.08)"],
-    paper: ["#ffffff", "#1b2029", "#626b7b", "#2b5fc4", "#d9dde4", "rgba(27,32,41,.06)"],
-    ember: ["#16120e", "#eee5d8", "#978a77", "#eba45f", "#33291f", "rgba(238,229,216,.08)"]
+    night: ["#16130f", "#efe8dc", "#a09484", "#e3876a", "#3a322a", "rgba(239,232,220,.08)"],
+    paper: ["#f5f0e6", "#1f1b16", "#6f665c", "#b3472c", "#d9cfbe", "rgba(31,27,22,.06)"],
+    ember: ["#16130f", "#efe8dc", "#a09484", "#e3876a", "#3a322a", "rgba(239,232,220,.08)"]
   };
   var theme = "night";
   try { var saved = localStorage.getItem("devslife-theme"); if (THEMES[saved]) theme = saved; } catch (e) {}
