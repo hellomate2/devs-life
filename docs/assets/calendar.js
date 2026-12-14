@@ -98,6 +98,25 @@
     var segs = EV.filter(function (e) { return !e.allDay && e.e > e.s && e.e > ws && e.s < we; }).map(function (e) {
       return { ev: e, a: Math.max(e.s, ws), b: Math.min(e.e, we), clipTop: e.s < ws, clipBot: e.e > we };
     }).sort(function (x, y) { return x.a - y.a || (y.b - y.a) - (x.b - x.a); });
+    // Bundle runs of short back-to-back blocks (under an hour each) into one 1 to 2 hour block.
+    var H = 36e5, merged = [], run = [];
+    function endRun() {
+      if (run.length > 1) merged.push({ ev: run[0].ev, group: run.slice(), a: run[0].a, b: run[run.length - 1].b, clipTop: run[0].clipTop, clipBot: run[run.length - 1].clipBot });
+      else if (run.length) merged.push(run[0]);
+      run = [];
+    }
+    segs.forEach(function (sg) {
+      var short = sg.b - sg.a < H && !sg.clipTop;
+      if (!short) { endRun(); merged.push(sg); return; }
+      if (run.length) {
+        var last = run[run.length - 1], span = run[run.length - 1].b - run[0].a;
+        var touches = sg.a >= last.b && sg.a - last.b <= 10 * 6e4;
+        if (!touches || span >= H || sg.b - run[0].a > 2 * H) endRun();
+      }
+      run.push(sg);
+    });
+    endRun();
+    segs = merged;
     // Overlap-safe lanes: within each cluster of touching blocks, give each block the first free lane.
     var cluster = [], clusterEnd = -Infinity, out = [];
     function flush() {
@@ -133,6 +152,7 @@
   var CK = { "": "Not checked", done: "Done", skipped: "Skipped" };
 
   function block(s, ws) {
+    if (s.group) return groupBlock(s, ws);
     var e = s.ev, hrs = 36e5;
     var top = (s.a - ws) / hrs, h = (s.b - s.a) / hrs;
     var mins = (s.b - s.a) / 6e4;
@@ -146,6 +166,17 @@
       (st === "done" ? "&#10003;" : st === "skipped" ? "&#8211;" : "") + "</button>" : "";
     return '<button type="button" class="' + cls + '" data-i="' + e.i + '" style="' + pos + "height:calc(" + h + ' * var(--hh) - 2px);left:' + (s.lane * w) + "%;width:calc(" + w + '% - 3px)">' +
       '<span class="ev-t">' + esc(e.title) + '</span><span class="ev-time">' + esc(range(e)) + "</span></button>" + ck;
+  }
+
+  function groupBlock(s, ws) {
+    var hrs = 36e5, top = (s.a - ws) / hrs, h = (s.b - s.a) / hrs, w = 100 / s.lanes;
+    var rows = s.group.map(function (g) {
+      var e = g.ev, st = stateOf(e.i).s;
+      var ck = DLX ? '<button type="button" class="evg-ck' + (st ? " is-" + st : "") + '" data-ck="' + e.i + '" aria-label="' + esc(e.title) + ": " + CK[st] + '. Tap to change.">' +
+        (st === "done" ? "&#10003;" : st === "skipped" ? "&#8211;" : "") + "</button>" : "";
+      return '<div class="evg-row c-' + e.cat + (st ? " is-" + st : "") + '">' + ck + '<button type="button" class="evg-t" data-i="' + e.i + '">' + esc(e.title) + '<span class="ev-time">' + esc(clock(e.s, e.off)) + "</span></button></div>";
+    }).join("");
+    return '<div class="ev evg c-' + s.ev.cat + '" style="top:calc(' + top + " * var(--hh));height:calc(" + h + ' * var(--hh) - 2px);left:' + (s.lane * w) + "%;width:calc(" + w + '% - 3px)">' + rows + "</div>";
   }
 
   function reviewKey() {

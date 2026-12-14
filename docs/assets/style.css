@@ -958,3 +958,35 @@ body { font-size: 16px; line-height: 1.55; }
 @media (max-width: 860px) { .dash.dash-simple { grid-template-columns: 1fr; } }
 /* Calendar: softer blocks */
 .c-class, .c-study, .c-life, .c-sleep, .c-transfer, .c-outreach, .c-project, .c-fun, .c-travel, .c-deadline, .c-fitness { --c-soft: color-mix(in srgb, var(--c) 14%, var(--card)); }
+/* Calendar: taller hours and bundled short blocks */
+.cal { --hh: 84px; }
+.ev .ev-t { font-size: 13.5px; font-weight: 600; }
+.ev .ev-time { font-size: 12px; }
+.evg { display: flex; flex-direction: column; gap: 2px; padding: 5px 6px; overflow: hidden; cursor: default; }
+.evg-row { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.evg-ck { flex: none; width: 16px; height: 16px; border: 1.5px solid var(--ink-3); border-radius: 4px; background: transparent; color: var(--ink); font-size: 11px; line-height: 1; padding: 0; cursor: pointer; }
+.evg-ck.is-done { background: var(--ok); border-color: var(--ok); color: var(--paper); }
+.evg-t { all: unset; cursor: pointer; flex: 1; min-width: 0; font-size: 13px; font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.evg-t .ev-time { font-weight: 400; color: var(--ink-3); margin-left: 6px; font-size: 11.5px; }
+.evg-row.is-done .evg-t { text-decoration: line-through; color: var(--ink-3); }
+/* Quick notes */
+.quick-notes .qn-form { display: flex; gap: 8px; margin: 10px 0 12px; }
+.quick-notes input { flex: 1; min-width: 0; font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 10px 12px; }
+.quick-notes input:focus { outline: 2px solid var(--accent); outline-offset: 0; }
+.quick-notes form button { font: 600 15px var(--sans); background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 8px; padding: 0 18px; cursor: pointer; }
+.qn-list, .qn-list ul { list-style: none; margin: 0; padding: 0; }
+.qn-day h3 { margin: 10px 0 4px; font: 600 13px var(--sans); color: var(--ink-3); }
+.qn-day li { display: flex; gap: 12px; align-items: baseline; padding: 6px 0; border-bottom: 1px solid var(--rule); }
+.qn-time { flex: none; width: 72px; color: var(--ink-3); font-size: 14px; font-variant-numeric: tabular-nums; }
+.qn-text { flex: 1; }
+.qn-del, .qn-clear { background: none; border: 0; color: var(--ink-3); cursor: pointer; font: inherit; }
+.qn-del { font-size: 18px; line-height: 1; padding: 0 4px; }
+.qn-del:hover, .qn-clear:hover { color: var(--accent); }
+.qn-empty { color: var(--ink-3); padding: 4px 0; }
+.qn-saved { font-size: 12.5px; color: var(--ink-3); margin: 8px 0 0; }
+/* Every page: readable headings and text, no tiny gray capitals */
+.w-sub, .group h3, .ablock h2, .ablock h3, #schedule h3, .tk-h2, .tk-h3 { font: 600 15px/1.3 var(--sans) !important; text-transform: none !important; letter-spacing: 0 !important; color: var(--ink) !important; }
+.wd-d, .kd-date span, .utag { text-transform: none; letter-spacing: 0; font-size: 12.5px; }
+.tk-main, .cal-main, main { font-size: 16px; }
+.tk-field span, .tk-muted, .lede, .ev-time, .cal-hr, .cal-legend { font-size: max(1em, 13px); }
+.cal-hr { font-size: 12px; }
