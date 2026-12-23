@@ -3,12 +3,14 @@
   var KEY='m16a-mt2-done', done={}, RKEY='m16a-mt2-redo', redo={};
   try{redo=JSON.parse(localStorage.getItem(RKEY)||'{}')}catch(e){}
   try{done=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
-  function save(){try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}}
+  function stamp(){try{localStorage.setItem('m16a-saved-at',new Date().toISOString())}catch(e){};note()}
+  function note(){var el=document.getElementById('savenote');if(!el)return;var t=null;try{t=localStorage.getItem('m16a-saved-at')}catch(e){}el.textContent=t?'Progress saved in this browser. Last saved '+new Date(t).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})+'.':'Progress saves in this browser as you tick boxes.'}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){};stamp()}
   function bar(el,n,t){if(el)el.style.width=(t?Math.round(100*n/t):0)+'%'}
   document.querySelectorAll('.q[id]').forEach(function(q){
     var cb=q.querySelector('input.done')||q.querySelector('input[type=checkbox]'); if(!cb)return;
     var rb=q.querySelector('input.redo'); if(rb){ if(redo[q.id]){rb.checked=true;q.classList.add('star')}
-      rb.addEventListener('change',function(){if(rb.checked){var p=q.querySelector('.p');redo[q.id]={u:location.pathname.split('/').pop(),t:document.title.split(' | ')[0],n:(q.querySelector('.qn')||{}).textContent||''}}else delete redo[q.id];q.classList.toggle('star',rb.checked);try{localStorage.setItem(RKEY,JSON.stringify(redo))}catch(e){}})}
+      rb.addEventListener('change',function(){if(rb.checked){var p=q.querySelector('.p');redo[q.id]={u:location.pathname.split('/').pop(),t:document.title.split(' | ')[0],n:(q.querySelector('.qn')||{}).textContent||''}}else delete redo[q.id];q.classList.toggle('star',rb.checked);try{localStorage.setItem(RKEY,JSON.stringify(redo))}catch(e){};stamp()})}
     if(done[q.id]){cb.checked=true;q.classList.add('done')}
     cb.addEventListener('change',function(){if(cb.checked)done[q.id]=1;else delete done[q.id];q.classList.toggle('done',cb.checked);save();upd()});
   });
@@ -23,6 +25,8 @@
     });
   }
   upd();
+  (function(){var m=document.querySelector('main');if(!m)return;var d=document.createElement('div');d.className='savebar';d.innerHTML='<span id="savenote"></span> <button type="button" id="clearprog">Clear my progress</button>';m.appendChild(d);note();
+    document.getElementById('clearprog').addEventListener('click',function(){if(!confirm('Clear every done and redo-later tick on this site?'))return;try{localStorage.removeItem(KEY);localStorage.removeItem(RKEY);localStorage.removeItem('m16a-saved-at')}catch(e){}location.reload()})})();
   var rl=document.getElementById('redolist');
   if(rl){var ks=Object.keys(redo).sort();rl.innerHTML=ks.length?'<ul>'+ks.map(function(k){var r=redo[k];return '<li><a href="'+r.u+'#'+k+'">'+r.t+': '+r.n+'</a></li>'}).join('')+'</ul>':'<p class="sub">Nothing marked yet. Tick "redo later" on any problem you got wrong, and it will be listed here.</p>'}
   if(location.hash){var hq=document.getElementById(location.hash.slice(1));if(hq&&hq.scrollIntoView)setTimeout(function(){hq.scrollIntoView()},400)}
